@@ -1,0 +1,112 @@
+{
+  "errors": [],
+  "motion": [
+    [
+      "16:35",
+      "51.2 FPS  ·  267 calls  ·  1230229 tris  ·  301 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "16:37",
+      "50.8 FPS  ·  267 calls  ·  1230229 tris  ·  301 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "16:39",
+      "49.3 FPS  ·  265 calls  ·  1229881 tris  ·  301 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "16:42",
+      "48.8 FPS  ·  263 calls  ·  1229161 tris  ·  302 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "16:44",
+      "47.5 FPS  ·  262 calls  ·  1224361 tris  ·  303 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "16:46",
+      "45.1 FPS  ·  361 calls  ·  1874605 tris  ·  303 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "16:48",
+      "43.4 FPS  ·  256 calls  ·  1223899 tris  ·  303 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "16:50",
+      "41.6 FPS  ·  355 calls  ·  1877771 tris  ·  303 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "16:53",
+      "38.0 FPS  ·  351 calls  ·  1864595 tris  ·  303 geo  ·  6 tex  ·  209 ms"
+    ]
+  ],
+  "cycle": [
+    [
+      "18:03",
+      "30.9 FPS  ·  324 calls  ·  1535697 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "19:41",
+      "48.0 FPS  ·  318 calls  ·  1630661 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "21:18",
+      "46.5 FPS  ·  313 calls  ·  1720561 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "22:53",
+      "46.5 FPS  ·  301 calls  ·  1650493 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "00:30",
+      "48.2 FPS  ·  277 calls  ·  1390329 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "02:06",
+      "49.7 FPS  ·  270 calls  ·  1343293 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "03:44",
+      "49.6 FPS  ·  298 calls  ·  1562441 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "05:20",
+      "46.8 FPS  ·  310 calls  ·  1633909 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "06:56",
+      "46.1 FPS  ·  311 calls  ·  1630949 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "08:32",
+      "49.1 FPS  ·  302 calls  ·  1617581 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "10:10",
+      "51.3 FPS  ·  280 calls  ·  1373957 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "11:46",
+      "52.8 FPS  ·  278 calls  ·  1348825 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "13:22",
+      "54.5 FPS  ·  270 calls  ·  1291245 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "14:59",
+      "53.8 FPS  ·  288 calls  ·  1387517 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "16:34",
+      "51.0 FPS  ·  323 calls  ·  1703541 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "18:11",
+      "49.5 FPS  ·  322 calls  ·  1520925 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ],
+    [
+      "19:47",
+      "49.5 FPS  ·  322 calls  ·  1520925 tris  ·  342 geo  ·  6 tex  ·  209 ms"
+    ]
+  ],
+  "location": ""
+}

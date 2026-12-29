@@ -1,0 +1,21 @@
+{
+  "errors": [],
+  "index": {
+    "title": "科大纪行 · USTC Odyssey",
+    "hudMs": 520
+  },
+  "metrics": "46.4 FPS  ·  265 calls  ·  1229014 tris  ·  272 geo  ·  1 tex  ·  198 ms",
+  "info": "XYZ 0.00 -0.08 -94.00\nYaw 3.14 rad\nDraw 265\n4–7 地标 · B 包围盒\nC 碰撞 · V 线框 · H 隐藏\n时间",
+  "world": {
+    "title": "科大纪行 · 场景工作台",
+    "hudMs": 455
+  },
+  "gameplay": {
+    "title": "科大纪行 · 交互工作台",
+    "hudMs": 136
+  },
+  "rendering": {
+    "title": "科大纪行 · 环境工作台",
+    "hudMs": 156
+  }
+}

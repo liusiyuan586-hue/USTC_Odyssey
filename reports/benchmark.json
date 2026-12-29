@@ -1,0 +1,178 @@
+{
+  "errors": [],
+  "readyMs": 649,
+  "device": [
+    1920,
+    1080,
+    "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  ],
+  "locked": true,
+  "library": [
+    [
+      "60.0 FPS  ·  264 calls  ·  1228978 tris  ·  272 geo  ·  1 tex  ·  228 ms",
+      "XYZ  0.00  -0.08  -86.18\nYaw  3.14 rad\nDraw  264\n"
+    ],
+    [
+      "60.0 FPS  ·  262 calls  ·  1228630 tris  ·  272 geo  ·  1 tex  ·  228 ms",
+      "XYZ  0.00  -0.08  -78.25\nYaw  3.14 rad\nDraw  260\n"
+    ],
+    [
+      "60.0 FPS  ·  260 calls  ·  1227910 tris  ·  278 geo  ·  1 tex  ·  228 ms",
+      "XYZ  0.00  -0.08  -70.43\nYaw  3.14 rad\nDraw  257\n"
+    ],
+    [
+      "59.9 FPS  ·  256 calls  ·  1222990 tris  ·  281 geo  ·  1 tex  ·  228 ms",
+      "XYZ  0.00  -0.08  -62.73\nYaw  3.14 rad\nDraw  248\n"
+    ],
+    [
+      "49.7 FPS  ·  243 calls  ·  1213416 tris  ·  281 geo  ·  1 tex  ·  228 ms",
+      "XYZ  0.00  0.00  -55.03\nYaw  3.14 rad\nDraw  243\n"
+    ],
+    [
+      "45.5 FPS  ·  236 calls  ·  1195224 tris  ·  281 geo  ·  1 tex  ·  228 ms",
+      "XYZ  0.00  -0.08  -47.22\nYaw  3.14 rad\nDraw  236\n"
+    ],
+    [
+      "44.6 FPS  ·  234 calls  ·  1183040 tris  ·  281 geo  ·  1 tex  ·  228 ms",
+      "XYZ  0.00  0.24  -39.40\nYaw  3.14 rad\nDraw  234\n"
+    ],
+    [
+      "45.6 FPS  ·  232 calls  ·  1180488 tris  ·  281 geo  ·  1 tex  ·  228 ms",
+      "XYZ  0.00  0.72  -31.58\nYaw  3.14 rad\nDraw  232\n"
+    ],
+    [
+      "45.2 FPS  ·  232 calls  ·  1180488 tris  ·  281 geo  ·  1 tex  ·  228 ms",
+      "XYZ  0.00  0.72  -30.88\nYaw  3.14 rad\nDraw  232\n"
+    ],
+    [
+      "45.0 FPS  ·  232 calls  ·  1180488 tris  ·  281 geo  ·  1 tex  ·  228 ms",
+      "XYZ  0.00  0.72  -30.88\nYaw  3.14 rad\nDraw  232\n"
+    ],
+    [
+      "44.9 FPS  ·  232 calls  ·  1180488 tris  ·  281 geo  ·  1 tex  ·  228 ms",
+      "XYZ  0.00  0.72  -30.88\nYaw  3.14 rad\nDraw  232\n"
+    ],
+    [
+      "44.6 FPS  ·  232 calls  ·  1180488 tris  ·  281 geo  ·  1 tex  ·  228 ms",
+      "XYZ  0.00  0.72  -30.88\nYaw  3.14 rad\nDraw  232\n"
+    ],
+    [
+      "45.0 FPS  ·  232 calls  ·  1180488 tris  ·  281 geo  ·  1 tex  ·  228 ms",
+      "XYZ  0.00  0.72  -30.88\nYaw  3.14 rad\nDraw  232\n"
+    ]
+  ],
+  "bridge": [
+    [
+      "60.6 FPS  ·  172 calls  ·  730302 tris  ·  327 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -68.72  1.74  62.42\nYaw  0.20 rad\nDraw  172\n"
+    ],
+    [
+      "60.1 FPS  ·  173 calls  ·  733422 tris  ·  327 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -61.06  1.42  60.87\nYaw  0.20 rad\nDraw  173\n"
+    ],
+    [
+      "60.0 FPS  ·  173 calls  ·  732582 tris  ·  328 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -53.40  0.95  59.32\nYaw  0.20 rad\nDraw  173\n"
+    ],
+    [
+      "60.0 FPS  ·  174 calls  ·  732774 tris  ·  328 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -45.74  0.39  57.77\nYaw  0.20 rad\nDraw  172\n"
+    ],
+    [
+      "60.0 FPS  ·  171 calls  ·  729526 tris  ·  328 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -38.08  0.01  56.21\nYaw  0.20 rad\nDraw  172\n"
+    ],
+    [
+      "60.0 FPS  ·  174 calls  ·  755134 tris  ·  329 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -30.42  -0.04  54.66\nYaw  0.20 rad\nDraw  175\n"
+    ],
+    [
+      "60.0 FPS  ·  173 calls  ·  725550 tris  ·  329 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -22.76  0.00  53.11\nYaw  0.20 rad\nDraw  176\n"
+    ]
+  ],
+  "dorm": [
+    [
+      "60.0 FPS  ·  167 calls  ·  841104 tris  ·  343 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -254.86  -0.08  142.41\nYaw  0.24 rad\nDraw  162\n"
+    ],
+    [
+      "60.0 FPS  ·  161 calls  ·  829696 tris  ·  343 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -256.72  -0.08  134.81\nYaw  0.24 rad\nDraw  156\n"
+    ],
+    [
+      "60.0 FPS  ·  156 calls  ·  780808 tris  ·  343 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -258.57  -0.08  127.22\nYaw  0.24 rad\nDraw  153\n"
+    ],
+    [
+      "60.1 FPS  ·  151 calls  ·  760116 tris  ·  343 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -260.43  0.01  119.63\nYaw  0.24 rad\nDraw  151\n"
+    ],
+    [
+      "60.0 FPS  ·  150 calls  ·  759708 tris  ·  343 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -262.29  -0.03  112.04\nYaw  0.24 rad\nDraw  149\n"
+    ],
+    [
+      "60.1 FPS  ·  144 calls  ·  736868 tris  ·  343 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -264.15  0.00  104.44\nYaw  0.24 rad\nDraw  141\n"
+    ],
+    [
+      "60.0 FPS  ·  137 calls  ·  703436 tris  ·  343 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -266.01  0.00  96.85\nYaw  0.24 rad\nDraw  136\n"
+    ]
+  ],
+  "canteen": [
+    [
+      "57.7 FPS  ·  150 calls  ·  738996 tris  ·  343 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -152.52  0.11  76.90\nYaw  1.01 rad\nDraw  148\n"
+    ],
+    [
+      "57.8 FPS  ·  147 calls  ·  733340 tris  ·  343 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -157.36  0.11  73.62\nYaw  1.01 rad\nDraw  147\n"
+    ],
+    [
+      "60.4 FPS  ·  147 calls  ·  733340 tris  ·  343 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -157.36  0.11  73.62\nYaw  1.01 rad\nDraw  147\n"
+    ],
+    [
+      "60.0 FPS  ·  147 calls  ·  733340 tris  ·  343 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -157.36  0.11  73.62\nYaw  1.01 rad\nDraw  147\n"
+    ],
+    [
+      "60.1 FPS  ·  147 calls  ·  733340 tris  ·  343 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -157.36  0.11  73.62\nYaw  1.01 rad\nDraw  147\n"
+    ],
+    [
+      "60.0 FPS  ·  147 calls  ·  733340 tris  ·  343 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -157.36  0.11  73.62\nYaw  1.01 rad\nDraw  147\n"
+    ]
+  ],
+  "overview": [
+    [
+      "57.1 FPS  ·  371 calls  ·  1459484 tris  ·  371 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -157.36  0.11  73.62\nYaw  1.01 rad\nDraw  147\n"
+    ],
+    [
+      "60.0 FPS  ·  371 calls  ·  1459484 tris  ·  371 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -157.36  0.11  73.62\nYaw  1.01 rad\nDraw  147\n"
+    ],
+    [
+      "60.0 FPS  ·  371 calls  ·  1459484 tris  ·  371 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -157.36  0.11  73.62\nYaw  1.01 rad\nDraw  147\n"
+    ],
+    [
+      "60.1 FPS  ·  371 calls  ·  1459484 tris  ·  371 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -157.36  0.11  73.62\nYaw  1.01 rad\nDraw  147\n"
+    ],
+    [
+      "60.0 FPS  ·  371 calls  ·  1459484 tris  ·  371 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -157.36  0.11  73.62\nYaw  1.01 rad\nDraw  147\n"
+    ],
+    [
+      "60.0 FPS  ·  371 calls  ·  1459484 tris  ·  371 geo  ·  1 tex  ·  228 ms",
+      "XYZ  -157.36  0.11  73.62\nYaw  1.01 rad\nDraw  147\n"
+    ]
+  ],
+  "reset": "XYZ  0.00  -0.08  -94.00\nYaw  3.14 rad\nDraw  246\n",
+  "resize": "1100"
+}

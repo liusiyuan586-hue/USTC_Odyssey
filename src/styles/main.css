@@ -1,0 +1,215 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #182932;
+  color: #fff;
+  font:
+    14px 'Microsoft YaHei',
+    sans-serif;
+  overflow: hidden;
+}
+#view {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+pre {
+  position: fixed;
+  top: 20%;
+  left: 5%;
+  background: #362c30;
+  padding: 18px;
+  white-space: pre-wrap;
+  max-width: 90%;
+}
+.brand,
+.clock,
+.guide,
+.readout,
+.place,
+.hint {
+  position: fixed;
+  background: #102734e6;
+  box-shadow: 0 5px 20px #06192420;
+  border: 1px solid #ffffff38;
+  border-radius: 12px;
+  padding: 13px 18px;
+  backdrop-filter: blur(10px);
+  pointer-events: none;
+}
+.brand {
+  left: 24px;
+  top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.brand svg {
+  width: 38px;
+  height: 38px;
+  color: #ffda91;
+}
+.brand strong {
+  font:
+    700 23px 'SimSun',
+    serif;
+  letter-spacing: 4px;
+}
+small {
+  display: block;
+  color: #ffda91;
+  letter-spacing: 2px;
+  font: 600 10px/1.6 Arial;
+  margin-top: 3px;
+}
+.clock {
+  top: 24px;
+  right: 24px;
+  pointer-events: auto;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 10px;
+}
+time {
+  font: 20px monospace;
+  color: #ffe0a0;
+  margin: 0 8px;
+}
+button {
+  font: inherit;
+  background: transparent;
+  border: none;
+  color: #e3edf2;
+  padding: 7px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+button:hover,
+button.active {
+  background: #ffe0a0;
+  color: #102734;
+}
+.guide,
+.place,
+.hint {
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+.guide {
+  display: flex;
+  gap: 20px;
+  font-size: 13px;
+}
+kbd {
+  font: bold 12px monospace;
+  color: #ffe2ac;
+  margin-right: 6px;
+}
+.hint {
+  bottom: 94px;
+  background: #102734c9;
+  padding: 8px 15px;
+}
+.place {
+  bottom: auto;
+  top: 18%;
+  font-size: 21px;
+  letter-spacing: 4px;
+}
+.aim {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  width: 6px;
+  height: 6px;
+  box-shadow: 0 0 4px #122639;
+  border-radius: 100%;
+  pointer-events: none;
+}
+.readout {
+  left: 24px;
+  bottom: 26px;
+  font: 14px/1.8 monospace;
+  white-space: pre-line;
+}
+.debug {
+  top: 126px;
+  bottom: auto;
+  pointer-events: auto;
+}
+input {
+  accent-color: #ffda91;
+  display: block;
+}
+.lil-gui.root {
+  --background-color: #142b38;
+  --widget-color: #35505b;
+  --number-color: #ffda91;
+  --title-background-color: #0d202b;
+  --font-size: 14px;
+  --widget-height: 26px;
+  top: 24px;
+  right: 24px;
+  border-radius: 9px;
+  overflow: hidden;
+}
+@media (max-width: 900px) {
+  .guide {
+    gap: 7px;
+    font-size: 11px;
+  }
+  .brand,
+  .clock,
+  .readout {
+    zoom: 0.8;
+  }
+  .clock {
+    top: 108px;
+  }
+  .readout {
+    bottom: 112px;
+  }
+  .debug {
+    bottom: auto;
+  }
+}
+@media (max-width: 580px) {
+  .guide {
+    white-space: normal;
+    width: 94%;
+    flex-wrap: wrap;
+  }
+  .clock {
+    left: 20px;
+    right: auto;
+  }
+  .hint {
+    bottom: 120px;
+  }
+  .lil-gui.root {
+    top: 112px;
+  }
+}
+.overview .aim,
+.overview .place,
+body.clean > div {
+  display: none;
+}
+.metrics {
+  position: fixed;
+  right: 24px;
+  top: 102px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: white;
+  font: 12px monospace;
+  background: #102734be;
+  pointer-events: none;
+}

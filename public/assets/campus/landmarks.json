@@ -1,0 +1,50 @@
+[
+  {
+    "id": "library",
+    "name": "图书教育中心",
+    "position": [
+      0,
+      -0.08,
+      -94
+    ],
+    "radius": 6,
+    "yaw": 3.141593,
+    "pitch": 0.45
+  },
+  {
+    "id": "lake",
+    "name": "永怀湖 · 思佩桥",
+    "position": [
+      -76.5,
+      1.85,
+      64
+    ],
+    "radius": 6,
+    "yaw": 0.2,
+    "pitch": 0.04
+  },
+  {
+    "id": "dormitory",
+    "name": "学生公寓",
+    "position": [
+      -253,
+      -0.08,
+      150
+    ],
+    "radius": 6,
+    "yaw": 0.24,
+    "pitch": 0.32
+  },
+  {
+    "id": "canteen",
+    "name": "学生食堂",
+    "position": [
+      -146,
+      0.114,
+      81
+    ],
+    "radius": 6,
+    "yaw": 1.01,
+    "pitch": 0.16
+  }
+]

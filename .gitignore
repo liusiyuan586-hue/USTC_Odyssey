@@ -1,0 +1,47 @@
+# Dependencies and build products
+node_modules/
+dist/
+coverage/
+.vite/
+.cache/
+.npm/
+*.tsbuildinfo
+.eslintcache
+playwright-report/
+test-results/
+
+# Local tools, caches and archives
+.tools/
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+*.tmp
+*.bak
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Local configuration and credentials
+.env*
+!.env.example
+*.local
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials.json
+secrets.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Offline authoring files. The runtime uses public/assets/campus/.
+*.blend
+*.blend[0-9]*
+/public/models/USTC_Gaoxin_v6_3.glb

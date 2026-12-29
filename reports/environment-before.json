@@ -1,0 +1,29 @@
+{
+  "errors": [],
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "move": "XYZ  0.00  -0.08  -89.53\nYaw  3.14 rad\nDraw  264\n",
+  "library": [
+    "60.0 FPS  ·  265 calls  ·  1229014 tris  ·  272 geo  ·  1 tex  ·  238 ms",
+    "60.1 FPS  ·  265 calls  ·  1229014 tris  ·  272 geo  ·  1 tex  ·  238 ms",
+    "59.9 FPS  ·  265 calls  ·  1229014 tris  ·  272 geo  ·  1 tex  ·  238 ms",
+    "60.1 FPS  ·  265 calls  ·  1229014 tris  ·  272 geo  ·  1 tex  ·  238 ms"
+  ],
+  "lake": [
+    "60.0 FPS  ·  173 calls  ·  705414 tris  ·  326 geo  ·  1 tex  ·  238 ms",
+    "60.0 FPS  ·  173 calls  ·  705414 tris  ·  326 geo  ·  1 tex  ·  238 ms",
+    "60.1 FPS  ·  173 calls  ·  705414 tris  ·  326 geo  ·  1 tex  ·  238 ms",
+    "59.9 FPS  ·  173 calls  ·  705414 tris  ·  326 geo  ·  1 tex  ·  238 ms"
+  ],
+  "night": [
+    "59.9 FPS  ·  173 calls  ·  705414 tris  ·  326 geo  ·  1 tex  ·  238 ms",
+    "60.0 FPS  ·  173 calls  ·  705414 tris  ·  326 geo  ·  1 tex  ·  238 ms",
+    "60.0 FPS  ·  173 calls  ·  705414 tris  ·  326 geo  ·  1 tex  ·  238 ms",
+    "60.0 FPS  ·  173 calls  ·  705414 tris  ·  326 geo  ·  1 tex  ·  238 ms"
+  ],
+  "overview": [
+    "59.9 FPS  ·  371 calls  ·  1459484 tris  ·  371 geo  ·  1 tex  ·  238 ms",
+    "60.0 FPS  ·  371 calls  ·  1459484 tris  ·  371 geo  ·  1 tex  ·  238 ms",
+    "60.1 FPS  ·  371 calls  ·  1459484 tris  ·  371 geo  ·  1 tex  ·  238 ms",
+    "60.0 FPS  ·  371 calls  ·  1459484 tris  ·  371 geo  ·  1 tex  ·  238 ms"
+  ]
+}

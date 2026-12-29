@@ -1,0 +1,73 @@
+{
+  "source": "USTC_Gaoxin_v6_3.blend",
+  "units": "m",
+  "axis": "Y-up",
+  "originBlender": [
+    -32.5,
+    20.5,
+    0.55
+  ],
+  "bounds": [
+    [
+      -430.0,
+      -0.465,
+      -262.0
+    ],
+    [
+      495.0,
+      74.16,
+      303.0
+    ]
+  ],
+  "spawn": [
+    0,
+    -0.08,
+    -94
+  ],
+  "visual": {
+    "bytes": 20640964,
+    "triangles": 1458524,
+    "instances": 78883,
+    "batches": 370,
+    "materials": 53
+  },
+  "collision": {
+    "bytes": 7226756,
+    "triangles": 276789,
+    "instances": 0,
+    "batches": 3,
+    "materials": 0
+  },
+  "removedTriangles": 13688,
+  "trees": 1618,
+  "lights": 64,
+  "categories": [
+    "Buildings",
+    "Windows",
+    "Terrain",
+    "Roads",
+    "Water",
+    "Trees",
+    "Grass",
+    "Bridges",
+    "Platforms",
+    "Lights",
+    "Props",
+    "Colliders",
+    "Landmarks"
+  ],
+  "platformSample": {
+    "x": -150.95,
+    "z": 81,
+    "levels": [
+      -0.46,
+      -0.29,
+      -0.26,
+      -0.08,
+      -0.076,
+      0.114,
+      4.02,
+      4.57
+    ]
+  }
+}

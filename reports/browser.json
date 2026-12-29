@@ -1,0 +1,17 @@
+{
+  "5174": "科大纪行 · 场景工作台",
+  "5175": "科大纪行 · 环境工作台",
+  "5176": "科大纪行 · 交互工作台",
+  "hudMs": 630,
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "spawn": "XYZ  0.00  -0.08  -94.00\nYaw  3.14 rad\nDraw  265\n",
+  "turn": "XYZ  0.00  -0.08  -94.00\nYaw  2.98 rad\nDraw  260\n",
+  "walk": "XYZ  0.00  -0.08  -85.87\nYaw  3.14 rad\nDraw  264\n",
+  "library_ground": "60.0 FPS  ·  265 calls  ·  1229014 tris  ·  283 geo  ·  1 tex  ·  206 ms",
+  "lake_ground": "60.0 FPS  ·  173 calls  ·  705414 tris  ·  327 geo  ·  1 tex  ·  206 ms",
+  "dormitory_ground": "60.0 FPS  ·  168 calls  ·  842064 tris  ·  338 geo  ·  1 tex  ·  206 ms",
+  "collision_debug": "60.0 FPS  ·  153 calls  ·  738996 tris  ·  341 geo  ·  1 tex  ·  206 ms",
+  "campus_overview": "60.1 FPS  ·  371 calls  ·  1459484 tris  ·  374 geo  ·  1 tex  ·  206 ms",
+  "wireframe": "29.6 FPS  ·  371 calls  ·  960 tris  ·  374 geo  ·  1 tex  ·  206 ms",
+  "errors": []
+}

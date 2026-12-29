@@ -1,0 +1,35 @@
+{
+  "name": "ustc-odyssey",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "dev:world": "vite --mode world --port 5174",
+    "dev:rendering": "vite --mode rendering --port 5175",
+    "dev:gameplay": "vite --mode gameplay --port 5176",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests vite.config.ts",
+    "format": "prettier --write src tests docs *.html README.md AGENTS.md *.ts *.js package.json tsconfig.json",
+    "test": "vitest run",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "check": "npm run lint && npm test && npm run build"
+  },
+  "dependencies": {
+    "lil-gui": "0.20.0",
+    "stats.js": "0.17.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/stats.js": "0.17.4",
+    "@types/three": "0.180.0",
+    "eslint": "^10.17.0",
+    "prettier": "^3.6.2",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.46.3",
+    "vite": "^7.2.2",
+    "vitest": "^4.0.8"
+  }
+}

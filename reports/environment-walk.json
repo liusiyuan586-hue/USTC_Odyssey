@@ -1,0 +1,43 @@
+{
+  "errors": [],
+  "motion": [
+    [
+      "16:35",
+      "51.5 FPS  ·  267 calls  ·  1230229 tris  ·  301 geo  ·  6 tex  ·  230 ms"
+    ],
+    [
+      "16:37",
+      "51.2 FPS  ·  267 calls  ·  1230229 tris  ·  301 geo  ·  6 tex  ·  230 ms"
+    ],
+    [
+      "16:39",
+      "48.7 FPS  ·  265 calls  ·  1229881 tris  ·  301 geo  ·  6 tex  ·  230 ms"
+    ],
+    [
+      "16:42",
+      "48.3 FPS  ·  263 calls  ·  1229161 tris  ·  302 geo  ·  6 tex  ·  230 ms"
+    ],
+    [
+      "16:44",
+      "47.1 FPS  ·  260 calls  ·  1224313 tris  ·  303 geo  ·  6 tex  ·  230 ms"
+    ],
+    [
+      "16:46",
+      "45.1 FPS  ·  260 calls  ·  1224313 tris  ·  303 geo  ·  6 tex  ·  230 ms"
+    ],
+    [
+      "16:48",
+      "43.1 FPS  ·  255 calls  ·  1223755 tris  ·  303 geo  ·  6 tex  ·  230 ms"
+    ],
+    [
+      "16:50",
+      "42.0 FPS  ·  250 calls  ·  1221439 tris  ·  303 geo  ·  6 tex  ·  230 ms"
+    ],
+    [
+      "16:53",
+      "40.3 FPS  ·  248 calls  ·  1216567 tris  ·  303 geo  ·  6 tex  ·  230 ms"
+    ]
+  ],
+  "cycle": [],
+  "location": "XYZ 0.00 0.00 -54.33\nYaw 3.14 rad\nDraw 244\n"
+}

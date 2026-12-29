@@ -1,0 +1,9 @@
+{
+  "errors": [],
+  "start": "16:30",
+  "running": "16:33",
+  "preset": "22:00",
+  "restored": "22:00",
+  "look": "XYZ  0.00  -0.08  -94.00\nYaw  2.91 rad\nDraw  245\n",
+  "sandbox": "科大纪行 · 环境调试\nTime · 时间\n当前小时\n时间倍率\n暂停昼夜 · P\n时间预设\n选择时段\n05:30 黎明\n07:00 清晨\n12:00 正午\n16:00 午后\n18:00 黄昏\n19:00 蓝调\n22:00 星空\n00:00 深夜\n选择时段\nSky · 天空\nLighting · 光照\nAtmosphere · 大气\nPostProcessing · 后处理\nPerformance · 性能\nFPS\nCalls\nTriangles\nTextures\n保存参数\n读取参数\n恢复默认\n环境检查\n时间 / h · P 继续\n光照环境\nRENDERING / 02\nXYZ 10.00 6.00 15.00\n时间 16.51 h"
+}

@@ -1,0 +1,7381 @@
+{
+  "source": "USTC_Gaoxin_v6_3.blend",
+  "blender": "5.3.0",
+  "objects": 301,
+  "types": {
+    "CAMERA": 16,
+    "MESH": 257,
+    "FONT": 27,
+    "LIGHT": 1
+  },
+  "meshData": 257,
+  "materials": 108,
+  "textures": 0,
+  "imageTextures": [],
+  "procedural": [
+    "沥青道路",
+    "浅灰混凝土",
+    "浅石铺地",
+    "科大红 · Red terracotta",
+    "草坪 · Sage green"
+  ],
+  "units": "METRIC",
+  "metersPerUnit": 1.0,
+  "axis": "Blender XYZ Z-up",
+  "collections": {
+    "04 · 4号学生公寓": {
+      "vertices": 49416,
+      "faces": 37054,
+      "triangles": 74140,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1482672,
+      "objects": 2
+    },
+    "05 · 5号学生公寓": {
+      "vertices": 45272,
+      "faces": 33946,
+      "triangles": 67924,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1358352,
+      "objects": 2
+    },
+    "06 · 6号学生公寓": {
+      "vertices": 45272,
+      "faces": 33946,
+      "triangles": 67924,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1358352,
+      "objects": 2
+    },
+    "07 · 7号学生公寓": {
+      "vertices": 61640,
+      "faces": 46222,
+      "triangles": 92476,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1849392,
+      "objects": 2
+    },
+    "09 · 师生活动中心": {
+      "vertices": 16608,
+      "faces": 12432,
+      "triangles": 24960,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 498816,
+      "objects": 8
+    },
+    "11 · 体育馆": {
+      "vertices": 23244,
+      "faces": 17401,
+      "triangles": 29708,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 635424,
+      "objects": 4
+    },
+    "12 · 体育场": {
+      "vertices": 6398,
+      "faces": 3632,
+      "triangles": 7834,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 170784,
+      "objects": 2
+    },
+    "13 · 教工食堂": {
+      "vertices": 5240,
+      "faces": 3922,
+      "triangles": 7876,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 157392,
+      "objects": 2
+    },
+    "14 · 教工公寓": {
+      "vertices": 24008,
+      "faces": 17994,
+      "triangles": 36036,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 720528,
+      "objects": 2
+    },
+    "15 · 行政与师生服务中心": {
+      "vertices": 25768,
+      "faces": 19302,
+      "triangles": 38700,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 773616,
+      "objects": 6
+    },
+    "16 · 图书教育中心": {
+      "vertices": 60488,
+      "faces": 44406,
+      "triangles": 85878,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1756392,
+      "objects": 8
+    },
+    "17 · 1号学科楼": {
+      "vertices": 71632,
+      "faces": 53656,
+      "triangles": 107584,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2150592,
+      "objects": 16
+    },
+    "18 · 信智大楼": {
+      "vertices": 65944,
+      "faces": 49406,
+      "triangles": 97400,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1960128,
+      "objects": 8
+    },
+    "19 · 2号学科楼": {
+      "vertices": 59744,
+      "faces": 44752,
+      "triangles": 89728,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1793664,
+      "objects": 14
+    },
+    "20 · 3号学科楼": {
+      "vertices": 52888,
+      "faces": 39538,
+      "triangles": 79588,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1589712,
+      "objects": 15
+    },
+    "04 · 球场与围网 / Outdoor courts": {
+      "vertices": 2600,
+      "faces": 1640,
+      "triangles": 3880,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 77760,
+      "objects": 9
+    },
+    "05 · 校门、街道设施与车辆 / Gates and furniture": {
+      "vertices": 109940,
+      "faces": 81847,
+      "triangles": 111376,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2655792,
+      "objects": 11
+    },
+    "00 · 场地与路网": {
+      "vertices": 3088,
+      "faces": 2316,
+      "triangles": 4632,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 92640,
+      "objects": 2
+    },
+    "01 · 水系与步桥": {
+      "vertices": 1056,
+      "faces": 354,
+      "triangles": 1052,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 25296,
+      "objects": 2
+    },
+    "06 · 绿化": {
+      "vertices": 457894,
+      "faces": 389938,
+      "triangles": 789584,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 14969736,
+      "objects": 1
+    },
+    "09 · 相机与摄影棚 / Studio": {
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 240,
+      "objects": 1
+    },
+    "A_Sports_Transition": {
+      "vertices": 7602,
+      "faces": 5307,
+      "triangles": 12192,
+      "duplicateTriangles": 2640,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 237528,
+      "objects": 5
+    },
+    "B_North_Canteen": {
+      "vertices": 11610,
+      "faces": 8103,
+      "triangles": 18624,
+      "duplicateTriangles": 2568,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 362808,
+      "objects": 5
+    },
+    "C_Central_Connection": {
+      "vertices": 8056,
+      "faces": 5488,
+      "triangles": 13192,
+      "duplicateTriangles": 1800,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 254976,
+      "objects": 5
+    },
+    "D_South_Canteen": {
+      "vertices": 10014,
+      "faces": 6975,
+      "triangles": 16092,
+      "duplicateTriangles": 2448,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 313272,
+      "objects": 5
+    },
+    "E_South_Plaza": {
+      "vertices": 9480,
+      "faces": 6588,
+      "triangles": 15264,
+      "duplicateTriangles": 2256,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 296928,
+      "objects": 5
+    },
+    "F_Residences": {
+      "vertices": 46080,
+      "faces": 33996,
+      "triangles": 70248,
+      "duplicateTriangles": 1920,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1395936,
+      "objects": 5
+    },
+    "F1 | 宿舍首层与基座": {
+      "vertices": 8172,
+      "faces": 6114,
+      "triangles": 12288,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 245520,
+      "objects": 8
+    },
+    "G_Waterfront": {
+      "vertices": 4578,
+      "faces": 3425,
+      "triangles": 6884,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 137544,
+      "objects": 3
+    },
+    "6.2 基座": {
+      "vertices": 7824,
+      "faces": 9158,
+      "triangles": 13868,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 260304,
+      "objects": 21
+    },
+    "6.2 路网": {
+      "vertices": 15968,
+      "faces": 23474,
+      "triangles": 31588,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 570672,
+      "objects": 7
+    },
+    "6.2 空廊": {
+      "vertices": 26472,
+      "faces": 20136,
+      "triangles": 45424,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 862752,
+      "objects": 36
+    },
+    "6.2 水桥": {
+      "vertices": 10904,
+      "faces": 7248,
+      "triangles": 18216,
+      "duplicateTriangles": 56,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 349440,
+      "objects": 3
+    },
+    "6.2 接台": {
+      "vertices": 3778,
+      "faces": 2541,
+      "triangles": 6280,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 120696,
+      "objects": 29
+    },
+    "63 北旋梯": {
+      "vertices": 12088,
+      "faces": 8578,
+      "triangles": 19108,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 374352,
+      "objects": 3
+    },
+    "63 南旋梯": {
+      "vertices": 12088,
+      "faces": 8578,
+      "triangles": 19108,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 374352,
+      "objects": 3
+    },
+    "63 食堂": {
+      "vertices": 40740,
+      "faces": 36568,
+      "triangles": 65344,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1273008,
+      "objects": 10
+    },
+    "63 思佩桥": {
+      "vertices": 17336,
+      "faces": 15380,
+      "triangles": 27576,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 538944,
+      "objects": 4
+    },
+    "63 三号学科楼": {
+      "vertices": 203410,
+      "faces": 182343,
+      "triangles": 325712,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 6349464,
+      "objects": 8
+    }
+  },
+  "geometry": [
+    {
+      "name": "4号学生公寓 · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          -292.42498779296875,
+          -210.50999450683594,
+          0.550000011920929
+        ],
+        [
+          -251.5749969482422,
+          -172.49000549316406,
+          55.84000015258789
+        ]
+      ],
+      "height": 55.29,
+      "vertices": 49064,
+      "faces": 36790,
+      "triangles": 73612,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1472112
+    },
+    {
+      "name": "4号学生公寓 · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          -292.0,
+          -213.0,
+          0.5699999928474426
+        ],
+        [
+          -252.0,
+          -172.25,
+          48.875
+        ]
+      ],
+      "height": 48.305,
+      "vertices": 352,
+      "faces": 264,
+      "triangles": 528,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 10560
+    },
+    {
+      "name": "5号学生公寓 · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          -350.42498779296875,
+          -158.50999450683594,
+          0.550000011920929
+        ],
+        [
+          -313.57501220703125,
+          -122.48999786376953,
+          55.84000015258789
+        ]
+      ],
+      "height": 55.29,
+      "vertices": 44920,
+      "faces": 33682,
+      "triangles": 67396,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1347792
+    },
+    {
+      "name": "5号学生公寓 · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          -350.0,
+          -161.0,
+          0.5699999928474426
+        ],
+        [
+          -314.0,
+          -122.25,
+          48.875
+        ]
+      ],
+      "height": 48.305,
+      "vertices": 352,
+      "faces": 264,
+      "triangles": 528,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 10560
+    },
+    {
+      "name": "6号学生公寓 · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          -371.42498779296875,
+          -98.51000213623047,
+          0.550000011920929
+        ],
+        [
+          -333.57501220703125,
+          -63.4900016784668,
+          55.84000015258789
+        ]
+      ],
+      "height": 55.29,
+      "vertices": 44920,
+      "faces": 33682,
+      "triangles": 67396,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1347792
+    },
+    {
+      "name": "6号学生公寓 · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          -371.0,
+          -101.0,
+          0.5699999928474426
+        ],
+        [
+          -334.0,
+          -63.25,
+          48.875
+        ]
+      ],
+      "height": 48.305,
+      "vertices": 352,
+      "faces": 264,
+      "triangles": 528,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 10560
+    },
+    {
+      "name": "7号学生公寓 · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          -352.42498779296875,
+          -35.5099983215332,
+          0.550000011920929
+        ],
+        [
+          -311.57501220703125,
+          2.509999990463257,
+          68.23999786376953
+        ]
+      ],
+      "height": 67.69,
+      "vertices": 61224,
+      "faces": 45910,
+      "triangles": 91852,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1836912
+    },
+    {
+      "name": "7号学生公寓 · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          -352.0,
+          -38.0,
+          0.5699999928474426
+        ],
+        [
+          -312.0,
+          2.75,
+          61.314998626708984
+        ]
+      ],
+      "height": 60.745,
+      "vertices": 416,
+      "faces": 312,
+      "triangles": 624,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 12480
+    },
+    {
+      "name": "师生活动中心 A · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          -82.66500091552734,
+          -168.30499267578125,
+          0.550000011920929
+        ],
+        [
+          -35.334999084472656,
+          -153.69500732421875,
+          21.1299991607666
+        ]
+      ],
+      "height": 20.58,
+      "vertices": 5336,
+      "faces": 3994,
+      "triangles": 8020,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 160272
+    },
+    {
+      "name": "师生活动中心 A · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          -64.4000015258789,
+          -171.0,
+          0.5699999928474426
+        ],
+        [
+          -53.599998474121094,
+          -167.39999389648438,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "师生活动中心 B · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          -82.66500091552734,
+          -187.30499267578125,
+          0.550000011920929
+        ],
+        [
+          -67.33499908447266,
+          -166.69500732421875,
+          21.1299991607666
+        ]
+      ],
+      "height": 20.58,
+      "vertices": 2776,
+      "faces": 2078,
+      "triangles": 4172,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 83376
+    },
+    {
+      "name": "师生活动中心 B · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          -79.87999725341797,
+          -190.0,
+          0.5699999928474426
+        ],
+        [
+          -70.12000274658203,
+          -186.39999389648438,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "师生活动中心 C · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          -50.665000915527344,
+          -187.30499267578125,
+          0.550000011920929
+        ],
+        [
+          -35.334999084472656,
+          -166.69500732421875,
+          21.1299991607666
+        ]
+      ],
+      "height": 20.58,
+      "vertices": 2776,
+      "faces": 2078,
+      "triangles": 4172,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 83376
+    },
+    {
+      "name": "师生活动中心 C · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          -47.880001068115234,
+          -190.0,
+          0.5699999928474426
+        ],
+        [
+          -38.119998931884766,
+          -186.39999389648438,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "师生活动中心 D · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          -82.66500091552734,
+          -200.30499267578125,
+          0.550000011920929
+        ],
+        [
+          -35.334999084472656,
+          -185.69500732421875,
+          21.1299991607666
+        ]
+      ],
+      "height": 20.58,
+      "vertices": 5336,
+      "faces": 3994,
+      "triangles": 8020,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 160272
+    },
+    {
+      "name": "师生活动中心 D · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          -64.4000015258789,
+          -203.0,
+          0.5699999928474426
+        ],
+        [
+          -53.599998474121094,
+          -199.39999389648438,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "体育馆 · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          -233.6649932861328,
+          92.69499969482422,
+          0.550000011920929
+        ],
+        [
+          -160.3350067138672,
+          180.30499267578125,
+          21.5
+        ]
+      ],
+      "height": 20.95,
+      "vertices": 9592,
+      "faces": 7194,
+      "triangles": 14388,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 287760
+    },
+    {
+      "name": "体育馆 · 菱格金属屋盖",
+      "type": "MESH",
+      "bounds": [
+        [
+          -234.0,
+          90.5,
+          5.25
+        ],
+        [
+          -160.0,
+          179.5,
+          21.8700008392334
+        ]
+      ],
+      "height": 16.62,
+      "vertices": 2616,
+      "faces": 1962,
+      "triangles": 3924,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 78480
+    },
+    {
+      "name": "体育馆 · 南入口",
+      "type": "FONT",
+      "bounds": [
+        [
+          -202.20115661621094,
+          87.18199920654297,
+          5.5815300941467285
+        ],
+        [
+          -195.85751342773438,
+          87.21798706054688,
+          7.072780132293701
+        ]
+      ],
+      "height": 1.4913,
+      "vertices": 10252,
+      "faces": 7657,
+      "triangles": 10220,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 245664
+    },
+    {
+      "name": "体育馆 · 陶板竖肋 入口楼梯",
+      "type": "MESH",
+      "bounds": [
+        [
+          -232.0,
+          87.27999877929688,
+          0.5400000214576721
+        ],
+        [
+          -162.6699981689453,
+          93.5,
+          19.0
+        ]
+      ],
+      "height": 18.46,
+      "vertices": 784,
+      "faces": 588,
+      "triangles": 1176,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 23520
+    },
+    {
+      "name": "400米跑道 · 八泳道线与足球场",
+      "type": "MESH",
+      "bounds": [
+        [
+          -355.260009765625,
+          35.04499816894531,
+          0.550000011920929
+        ],
+        [
+          -258.739990234375,
+          215.9550018310547,
+          3.0516600608825684
+        ]
+      ],
+      "height": 2.5017,
+      "vertices": 3894,
+      "faces": 1774,
+      "triangles": 4038,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 95184
+    },
+    {
+      "name": "体育场 · 西侧看台与轻钢雨棚",
+      "type": "MESH",
+      "bounds": [
+        [
+          -371.0,
+          76.5,
+          0.4399999976158142
+        ],
+        [
+          -355.0,
+          174.5,
+          11.375
+        ]
+      ],
+      "height": 10.935,
+      "vertices": 2504,
+      "faces": 1858,
+      "triangles": 3796,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 75600
+    },
+    {
+      "name": "教工食堂 · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          20.575000762939453,
+          150.60499572753906,
+          0.550000011920929
+        ],
+        [
+          66.42500305175781,
+          209.39500427246094,
+          13.329999923706055
+        ]
+      ],
+      "height": 12.78,
+      "vertices": 5144,
+      "faces": 3850,
+      "triangles": 7732,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 154512
+    },
+    {
+      "name": "教工食堂 · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          38.099998474121094,
+          148.0,
+          0.5699999928474426
+        ],
+        [
+          48.900001525878906,
+          151.60000610351562,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "人才公寓 · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          20.575000762939453,
+          110.6050033569336,
+          0.550000011920929
+        ],
+        [
+          89.42500305175781,
+          133.39500427246094,
+          37.33000183105469
+        ]
+      ],
+      "height": 36.78,
+      "vertices": 23912,
+      "faces": 17922,
+      "triangles": 35892,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 717648
+    },
+    {
+      "name": "人才公寓 · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          49.599998474121094,
+          108.0,
+          0.5699999928474426
+        ],
+        [
+          60.400001525878906,
+          111.5999984741211,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "行政服务中心 A · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          87.33499908447266,
+          175.69500732421875,
+          0.550000011920929
+        ],
+        [
+          156.6649932861328,
+          196.30499267578125,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 9512,
+      "faces": 7122,
+      "triangles": 14292,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 285648
+    },
+    {
+      "name": "行政服务中心 A · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          116.5999984741211,
+          173.0,
+          0.5699999928474426
+        ],
+        [
+          127.4000015258789,
+          176.60000610351562,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "行政服务中心 B · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          135.3350067138672,
+          117.69499969482422,
+          0.550000011920929
+        ],
+        [
+          156.6649932861328,
+          177.30499267578125,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 7976,
+      "faces": 5978,
+      "triangles": 11972,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 239376
+    },
+    {
+      "name": "行政服务中心 B · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          140.60000610351562,
+          115.0,
+          0.5699999928474426
+        ],
+        [
+          151.39999389648438,
+          118.5999984741211,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "行政服务中心 C · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          103.33499908447266,
+          99.69499969482422,
+          0.550000011920929
+        ],
+        [
+          156.6649932861328,
+          119.30500030517578,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 7992,
+      "faces": 5986,
+      "triangles": 12004,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 239952
+    },
+    {
+      "name": "行政服务中心 C · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          124.5999984741211,
+          97.0,
+          0.5699999928474426
+        ],
+        [
+          135.39999389648438,
+          100.5999984741211,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "图教中心 北翼 · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          -2.6649999618530273,
+          15.694999694824219,
+          0.550000011920929
+        ],
+        [
+          107.66500091552734,
+          42.30500030517578,
+          16.0
+        ]
+      ],
+      "height": 15.45,
+      "vertices": 8832,
+      "faces": 6624,
+      "triangles": 13248,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 264960
+    },
+    {
+      "name": "图教中心 南翼 · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          -21.665000915527344,
+          -63.30500030517578,
+          0.550000011920929
+        ],
+        [
+          107.66500091552734,
+          -29.69499969482422,
+          16.0
+        ]
+      ],
+      "height": 15.45,
+      "vertices": 10224,
+      "faces": 7668,
+      "triangles": 15336,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 306720
+    },
+    {
+      "name": "图教中心 东翼 · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          74.33499908447266,
+          -31.30500030517578,
+          0.550000011920929
+        ],
+        [
+          107.66500091552734,
+          17.30500030517578,
+          16.0
+        ]
+      ],
+      "height": 15.45,
+      "vertices": 4848,
+      "faces": 3636,
+      "triangles": 7272,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 145440
+    },
+    {
+      "name": "图教中心 西翼 · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          -21.665000915527344,
+          -31.30500030517578,
+          0.550000011920929
+        ],
+        [
+          -1.3350000381469727,
+          -8.694999694824219,
+          16.0
+        ]
+      ],
+      "height": 15.45,
+      "vertices": 2544,
+      "faces": 1908,
+      "triangles": 3816,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 76320
+    },
+    {
+      "name": "图书馆塔楼 · 白色幕墙与科大红立面",
+      "type": "MESH",
+      "bounds": [
+        [
+          -63.45500183105469,
+          -10.574999809265137,
+          0.550000011920929
+        ],
+        [
+          -1.5449999570846558,
+          60.20000076293945,
+          73.6500015258789
+        ]
+      ],
+      "height": 73.1,
+      "vertices": 12136,
+      "faces": 9006,
+      "triangles": 18396,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 366384
+    },
+    {
+      "name": "图书馆 · USTC标识",
+      "type": "FONT",
+      "bounds": [
+        [
+          -58.49602127075195,
+          51.012001037597656,
+          68.5057601928711
+        ],
+        [
+          -48.37974166870117,
+          51.04800033569336,
+          71.38150024414062
+        ]
+      ],
+      "height": 2.8757,
+      "vertices": 3144,
+      "faces": 2342,
+      "triangles": 3128,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 75264
+    },
+    {
+      "name": "图书馆入口字",
+      "type": "FONT",
+      "bounds": [
+        [
+          -40.26380157470703,
+          51.11199951171875,
+          11.005000114440918
+        ],
+        [
+          -25.12881088256836,
+          51.14799880981445,
+          14.610520362854004
+        ]
+      ],
+      "height": 3.6055,
+      "vertices": 9924,
+      "faces": 7419,
+      "triangles": 9900,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 237888
+    },
+    {
+      "name": "图教中心 · 北轴铺地 旗台 门前灯带",
+      "type": "MESH",
+      "bounds": [
+        [
+          -59.439998626708984,
+          -63.689998626708984,
+          0.5550000071525574
+        ],
+        [
+          100.0,
+          199.5,
+          74.70999908447266
+        ]
+      ],
+      "height": 74.155,
+      "vertices": 8836,
+      "faces": 5803,
+      "triangles": 14782,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 283416
+    },
+    {
+      "name": "1号学科楼 A · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          195.3350067138672,
+          180.69500732421875,
+          0.550000011920929
+        ],
+        [
+          360.57000732421875,
+          202.30499267578125,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 20840,
+      "faces": 15614,
+      "triangles": 31292,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 625584
+    },
+    {
+      "name": "1号学科楼 A · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          196.74000549316406,
+          178.0,
+          0.5699999928474426
+        ],
+        [
+          356.260009765625,
+          181.8000030517578,
+          21.5
+        ]
+      ],
+      "height": 20.93,
+      "vertices": 528,
+      "faces": 396,
+      "triangles": 792,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 15840
+    },
+    {
+      "name": "1号学科楼 B · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          211.3350067138672,
+          139.69500732421875,
+          0.550000011920929
+        ],
+        [
+          291.6650085449219,
+          162.30499267578125,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 11432,
+      "faces": 8558,
+      "triangles": 17180,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 343344
+    },
+    {
+      "name": "1号学科楼 B · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          212.74000549316406,
+          137.0,
+          0.5699999928474426
+        ],
+        [
+          288.260009765625,
+          140.8000030517578,
+          21.5
+        ]
+      ],
+      "height": 20.93,
+      "vertices": 304,
+      "faces": 228,
+      "triangles": 456,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 9120
+    },
+    {
+      "name": "1号学科楼 C · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          211.3350067138672,
+          118.69499969482422,
+          0.550000011920929
+        ],
+        [
+          227.6649932861328,
+          141.30499267578125,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 3816,
+      "faces": 2858,
+      "triangles": 5732,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 114576
+    },
+    {
+      "name": "1号学科楼 C · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          212.74000549316406,
+          116.0,
+          0.5699999928474426
+        ],
+        [
+          225.25999450683594,
+          119.80000305175781,
+          21.5
+        ]
+      ],
+      "height": 20.93,
+      "vertices": 136,
+      "faces": 102,
+      "triangles": 204,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4080
+    },
+    {
+      "name": "1号学科楼 D · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          275.3349914550781,
+          118.69499969482422,
+          0.550000011920929
+        ],
+        [
+          291.6650085449219,
+          141.30499267578125,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 3816,
+      "faces": 2858,
+      "triangles": 5732,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 114576
+    },
+    {
+      "name": "1号学科楼 D · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          276.739990234375,
+          116.0,
+          0.5699999928474426
+        ],
+        [
+          289.260009765625,
+          119.80000305175781,
+          21.5
+        ]
+      ],
+      "height": 20.93,
+      "vertices": 136,
+      "faces": 102,
+      "triangles": 204,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4080
+    },
+    {
+      "name": "1号学科楼 E · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          211.3350067138672,
+          99.69499969482422,
+          0.550000011920929
+        ],
+        [
+          291.6650085449219,
+          120.30500030517578,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 11032,
+      "faces": 8258,
+      "triangles": 16580,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 331344
+    },
+    {
+      "name": "1号学科楼 E · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          212.74000549316406,
+          97.0,
+          0.5699999928474426
+        ],
+        [
+          288.260009765625,
+          100.80000305175781,
+          21.5
+        ]
+      ],
+      "height": 20.93,
+      "vertices": 304,
+      "faces": 228,
+      "triangles": 456,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 9120
+    },
+    {
+      "name": "1号学科楼 F · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          308.3349914550781,
+          98.69499969482422,
+          0.550000011920929
+        ],
+        [
+          356.6650085449219,
+          153.30499267578125,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 10648,
+      "faces": 7978,
+      "triangles": 15988,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 319632
+    },
+    {
+      "name": "1号学科楼 F · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          327.1000061035156,
+          96.0,
+          0.5699999928474426
+        ],
+        [
+          337.8999938964844,
+          99.5999984741211,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "1号学科楼 G · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          264.3349914550781,
+          160.69500732421875,
+          0.550000011920929
+        ],
+        [
+          282.6650085449219,
+          182.30499267578125,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 4296,
+      "faces": 3218,
+      "triangles": 6452,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 128976
+    },
+    {
+      "name": "1号学科楼 G · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          265.739990234375,
+          158.0,
+          0.5699999928474426
+        ],
+        [
+          281.260009765625,
+          161.8000030517578,
+          21.5
+        ]
+      ],
+      "height": 20.93,
+      "vertices": 144,
+      "faces": 108,
+      "triangles": 216,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4320
+    },
+    {
+      "name": "1号学科楼 H · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          318.3349914550781,
+          151.69500732421875,
+          0.550000011920929
+        ],
+        [
+          329.6650085449219,
+          182.30499267578125,
+          23.5
+        ]
+      ],
+      "height": 22.95,
+      "vertices": 4008,
+      "faces": 3006,
+      "triangles": 6012,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 120240
+    },
+    {
+      "name": "1号学科楼 H · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          320.3999938964844,
+          149.0,
+          0.5699999928474426
+        ],
+        [
+          327.6000061035156,
+          152.60000610351562,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "信智大楼 A · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          206.3350067138672,
+          26.69499969482422,
+          0.550000011920929
+        ],
+        [
+          285.6650085449219,
+          53.30500030517578,
+          46.33000183105469
+        ]
+      ],
+      "height": 45.78,
+      "vertices": 23032,
+      "faces": 17258,
+      "triangles": 34580,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 691344
+    },
+    {
+      "name": "信智大楼 A · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          205.89999389648438,
+          26.450000762939453,
+          1.100000023841858
+        ],
+        [
+          285.0,
+          53.54999923706055,
+          43.599998474121094
+        ]
+      ],
+      "height": 42.5,
+      "vertices": 472,
+      "faces": 354,
+      "triangles": 708,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 14160
+    },
+    {
+      "name": "信智大楼 B · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          201.3350067138672,
+          -49.30500030517578,
+          0.550000011920929
+        ],
+        [
+          285.6650085449219,
+          -21.69499969482422,
+          46.33000183105469
+        ]
+      ],
+      "height": 45.78,
+      "vertices": 23992,
+      "faces": 17978,
+      "triangles": 36020,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 720144
+    },
+    {
+      "name": "信智大楼 B · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          200.89999389648438,
+          -49.54999923706055,
+          1.100000023841858
+        ],
+        [
+          285.0,
+          -21.450000762939453,
+          43.599998474121094
+        ]
+      ],
+      "height": 42.5,
+      "vertices": 472,
+      "faces": 354,
+      "triangles": 708,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 14160
+    },
+    {
+      "name": "信智大楼 C · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          269.3349914550781,
+          -23.30500030517578,
+          0.550000011920929
+        ],
+        [
+          288.6650085449219,
+          28.30500030517578,
+          46.33000183105469
+        ]
+      ],
+      "height": 45.78,
+      "vertices": 13176,
+      "faces": 9878,
+      "triangles": 19772,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 395376
+    },
+    {
+      "name": "信智大楼 · 东墙题字",
+      "type": "FONT",
+      "bounds": [
+        [
+          289.22198486328125,
+          -12.260199546813965,
+          37.947750091552734
+        ],
+        [
+          289.25799560546875,
+          -4.625269889831543,
+          40.11811065673828
+        ]
+      ],
+      "height": 2.1704,
+      "vertices": 3144,
+      "faces": 2342,
+      "triangles": 3128,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 75264
+    },
+    {
+      "name": "信智大楼 C · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          287.04998779296875,
+          -25.0,
+          0.5
+        ],
+        [
+          294.1499938964844,
+          30.0,
+          43.95000076293945
+        ]
+      ],
+      "height": 43.45,
+      "vertices": 1224,
+      "faces": 918,
+      "triangles": 1836,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 36720
+    },
+    {
+      "name": "信智楼 · 中庭铺地与白色内立面",
+      "type": "MESH",
+      "bounds": [
+        [
+          192.0,
+          -22.5,
+          0.550000011920929
+        ],
+        [
+          316.0,
+          27.5,
+          43.130001068115234
+        ]
+      ],
+      "height": 42.58,
+      "vertices": 432,
+      "faces": 324,
+      "triangles": 648,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 12960
+    },
+    {
+      "name": "2号学科楼 A · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          222.3350067138672,
+          -133.30499267578125,
+          0.550000011920929
+        ],
+        [
+          334.6650085449219,
+          -107.69499969482422,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 14888,
+      "faces": 11150,
+      "triangles": 22364,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 447024
+    },
+    {
+      "name": "2号学科楼 A · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          221.60000610351562,
+          -136.0,
+          0.5699999928474426
+        ],
+        [
+          283.8999938964844,
+          -108.5,
+          17.0
+        ]
+      ],
+      "height": 16.43,
+      "vertices": 208,
+      "faces": 156,
+      "triangles": 312,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 6240
+    },
+    {
+      "name": "2号学科楼 B · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          209.3350067138672,
+          -168.30499267578125,
+          0.550000011920929
+        ],
+        [
+          269.6650085449219,
+          -146.69500732421875,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 8904,
+      "faces": 6666,
+      "triangles": 13380,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 267408
+    },
+    {
+      "name": "2号学科楼 B · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          208.60000610351562,
+          -171.0,
+          0.5699999928474426
+        ],
+        [
+          244.89999389648438,
+          -147.5,
+          17.0
+        ]
+      ],
+      "height": 16.43,
+      "vertices": 192,
+      "faces": 144,
+      "triangles": 288,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 5760
+    },
+    {
+      "name": "2号学科楼 C · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          190.3350067138672,
+          -203.30499267578125,
+          0.550000011920929
+        ],
+        [
+          269.6650085449219,
+          -179.69500732421875,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 11432,
+      "faces": 8558,
+      "triangles": 17180,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 343344
+    },
+    {
+      "name": "2号学科楼 C · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          189.60000610351562,
+          -206.0,
+          0.5699999928474426
+        ],
+        [
+          235.39999389648438,
+          -180.5,
+          17.0
+        ]
+      ],
+      "height": 16.43,
+      "vertices": 200,
+      "faces": 150,
+      "triangles": 300,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 6000
+    },
+    {
+      "name": "2号学科楼 D · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          282.3349914550781,
+          -199.30499267578125,
+          0.550000011920929
+        ],
+        [
+          334.6650085449219,
+          -176.69500732421875,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 8344,
+      "faces": 6250,
+      "triangles": 12532,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 250512
+    },
+    {
+      "name": "2号学科楼 D · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          281.6000061035156,
+          -202.0,
+          0.5699999928474426
+        ],
+        [
+          313.8999938964844,
+          -177.5,
+          17.0
+        ]
+      ],
+      "height": 16.43,
+      "vertices": 192,
+      "faces": 144,
+      "triangles": 288,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 5760
+    },
+    {
+      "name": "2号学科楼 E · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          307.3349914550781,
+          -178.30499267578125,
+          0.550000011920929
+        ],
+        [
+          334.6650085449219,
+          -131.69500732421875,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 7320,
+      "faces": 5486,
+      "triangles": 10988,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 219696
+    },
+    {
+      "name": "2号学科楼 E · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          315.6000061035156,
+          -181.0,
+          0.5699999928474426
+        ],
+        [
+          326.3999938964844,
+          -177.39999389648438,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "2号学科楼 F · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          268.3349914550781,
+          -163.30499267578125,
+          0.550000011920929
+        ],
+        [
+          308.6650085449219,
+          -152.69500732421875,
+          23.5
+        ]
+      ],
+      "height": 22.95,
+      "vertices": 5368,
+      "faces": 4026,
+      "triangles": 8052,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 161040
+    },
+    {
+      "name": "2号学科楼 F · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          283.1000061035156,
+          -166.0,
+          0.5699999928474426
+        ],
+        [
+          293.8999938964844,
+          -162.39999389648438,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "2号学科楼 G · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          259.3349914550781,
+          -181.30499267578125,
+          0.550000011920929
+        ],
+        [
+          269.6650085449219,
+          -166.69500732421875,
+          23.5
+        ]
+      ],
+      "height": 22.95,
+      "vertices": 2408,
+      "faces": 1806,
+      "triangles": 3612,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 72240
+    },
+    {
+      "name": "2号学科楼 G · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          261.2200012207031,
+          -184.0,
+          0.5699999928474426
+        ],
+        [
+          267.7799987792969,
+          -180.39999389648438,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "3号学科楼 A · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          36.334999084472656,
+          -133.30499267578125,
+          0.550000011920929
+        ],
+        [
+          120.66500091552734,
+          -111.69499969482422,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 11912,
+      "faces": 8918,
+      "triangles": 17900,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 357744
+    },
+    {
+      "name": "3号学科楼 A · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          35.599998474121094,
+          -136.0,
+          0.5699999928474426
+        ],
+        [
+          83.9000015258789,
+          -112.5,
+          17.0
+        ]
+      ],
+      "height": 16.43,
+      "vertices": 192,
+      "faces": 144,
+      "triangles": 288,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 5760
+    },
+    {
+      "name": "3号学科楼 B · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          36.334999084472656,
+          -173.30499267578125,
+          0.550000011920929
+        ],
+        [
+          59.665000915527344,
+          -131.69500732421875,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 6392,
+      "faces": 4790,
+      "triangles": 9596,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 191856
+    },
+    {
+      "name": "3号学科楼 B · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          42.599998474121094,
+          -176.0,
+          0.5699999928474426
+        ],
+        [
+          53.400001525878906,
+          -172.39999389648438,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "3号学科楼 C · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          58.334999084472656,
+          -173.30499267578125,
+          0.550000011920929
+        ],
+        [
+          135.6649932861328,
+          -151.69500732421875,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 10904,
+      "faces": 8162,
+      "triangles": 16388,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 327504
+    },
+    {
+      "name": "3号学科楼 C · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          57.599998474121094,
+          -176.0,
+          0.5699999928474426
+        ],
+        [
+          102.4000015258789,
+          -152.5,
+          17.0
+        ]
+      ],
+      "height": 16.43,
+      "vertices": 192,
+      "faces": 144,
+      "triangles": 288,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 5760
+    },
+    {
+      "name": "3号学科楼 D · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          42.334999084472656,
+          -205.30499267578125,
+          0.550000011920929
+        ],
+        [
+          135.6649932861328,
+          -182.69500732421875,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 12920,
+      "faces": 9674,
+      "triangles": 19412,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 387984
+    },
+    {
+      "name": "3号学科楼 D · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          41.599998474121094,
+          -208.0,
+          0.5699999928474426
+        ],
+        [
+          94.4000015258789,
+          -183.5,
+          17.0
+        ]
+      ],
+      "height": 16.43,
+      "vertices": 192,
+      "faces": 144,
+      "triangles": 288,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 5760
+    },
+    {
+      "name": "3号学科楼 E · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          101.33499908447266,
+          -153.30499267578125,
+          0.550000011920929
+        ],
+        [
+          120.66500091552734,
+          -131.69500732421875,
+          25.329999923706055
+        ]
+      ],
+      "height": 24.78,
+      "vertices": 4296,
+      "faces": 3218,
+      "triangles": 6452,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 128976
+    },
+    {
+      "name": "3号学科楼 E · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          105.5999984741211,
+          -156.0,
+          0.5699999928474426
+        ],
+        [
+          116.4000015258789,
+          -152.39999389648438,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "3号学科楼 F · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          116.33499908447266,
+          -184.30499267578125,
+          0.550000011920929
+        ],
+        [
+          135.6649932861328,
+          -171.69500732421875,
+          23.5
+        ]
+      ],
+      "height": 22.95,
+      "vertices": 2968,
+      "faces": 2226,
+      "triangles": 4452,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 89040
+    },
+    {
+      "name": "3号学科楼 F · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          120.5999984741211,
+          -187.0,
+          0.5699999928474426
+        ],
+        [
+          131.39999389648438,
+          -183.39999389648438,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "3号学科楼 G · 体量、窗网与檐口",
+      "type": "MESH",
+      "bounds": [
+        [
+          50.334999084472656,
+          -184.30499267578125,
+          0.550000011920929
+        ],
+        [
+          62.665000915527344,
+          -171.69500732421875,
+          23.5
+        ]
+      ],
+      "height": 22.95,
+      "vertices": 2008,
+      "faces": 1506,
+      "triangles": 3012,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 60240
+    },
+    {
+      "name": "3号学科楼 G · 出入口与表皮",
+      "type": "MESH",
+      "bounds": [
+        [
+          52.58000183105469,
+          -187.0,
+          0.5699999928474426
+        ],
+        [
+          60.41999816894531,
+          -183.39999389648438,
+          4.769999980926514
+        ]
+      ],
+      "height": 4.2,
+      "vertices": 96,
+      "faces": 72,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "3号学科楼 · 圆形玻璃门厅",
+      "type": "MESH",
+      "bounds": [
+        [
+          118.4000015258789,
+          -144.10000610351562,
+          0.550000011920929
+        ],
+        [
+          143.60000610351562,
+          -118.9000015258789,
+          15.975000381469727
+        ]
+      ],
+      "height": 15.425,
+      "vertices": 528,
+      "faces": 324,
+      "triangles": 936,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 17568
+    },
+    {
+      "name": "basketball1",
+      "type": "MESH",
+      "bounds": [
+        [
+          -241.05999755859375,
+          -215.0519561767578,
+          0.5400000214576721
+        ],
+        [
+          -222.94000244140625,
+          -183.9480438232422,
+          4.375
+        ]
+      ],
+      "height": 3.835,
+      "vertices": 348,
+      "faces": 219,
+      "triangles": 510,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 10296
+    },
+    {
+      "name": "basketball2",
+      "type": "MESH",
+      "bounds": [
+        [
+          -222.05999755859375,
+          -215.0519561767578,
+          0.5400000214576721
+        ],
+        [
+          -203.94000244140625,
+          -183.9480438232422,
+          4.375
+        ]
+      ],
+      "height": 3.835,
+      "vertices": 348,
+      "faces": 219,
+      "triangles": 510,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 10296
+    },
+    {
+      "name": "basketball3",
+      "type": "MESH",
+      "bounds": [
+        [
+          -203.05999755859375,
+          -215.0519561767578,
+          0.5400000214576721
+        ],
+        [
+          -184.94000244140625,
+          -183.9480438232422,
+          4.375
+        ]
+      ],
+      "height": 3.835,
+      "vertices": 348,
+      "faces": 219,
+      "triangles": 510,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 10296
+    },
+    {
+      "name": "basketball4",
+      "type": "MESH",
+      "bounds": [
+        [
+          -184.05999755859375,
+          -215.0519561767578,
+          0.5400000214576721
+        ],
+        [
+          -165.94000244140625,
+          -183.9480438232422,
+          4.375
+        ]
+      ],
+      "height": 3.835,
+      "vertices": 348,
+      "faces": 219,
+      "triangles": 510,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 10296
+    },
+    {
+      "name": "basketball5",
+      "type": "MESH",
+      "bounds": [
+        [
+          -333.05999755859375,
+          1.9480400085449219,
+          0.5400000214576721
+        ],
+        [
+          -314.94000244140625,
+          33.05195999145508,
+          4.375
+        ]
+      ],
+      "height": 3.835,
+      "vertices": 348,
+      "faces": 219,
+      "triangles": 510,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 10296
+    },
+    {
+      "name": "basketball6",
+      "type": "MESH",
+      "bounds": [
+        [
+          -314.05999755859375,
+          1.9480400085449219,
+          0.5400000214576721
+        ],
+        [
+          -295.94000244140625,
+          33.05195999145508,
+          4.375
+        ]
+      ],
+      "height": 3.835,
+      "vertices": 348,
+      "faces": 219,
+      "triangles": 510,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 10296
+    },
+    {
+      "name": "tennis1",
+      "type": "MESH",
+      "bounds": [
+        [
+          -159.55999755859375,
+          -222.0519561767578,
+          0.5400000214576721
+        ],
+        [
+          -140.44000244140625,
+          -184.9480438232422,
+          3.284640073776245
+        ]
+      ],
+      "height": 2.7446,
+      "vertices": 184,
+      "faces": 119,
+      "triangles": 290,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 5688
+    },
+    {
+      "name": "tennis2",
+      "type": "MESH",
+      "bounds": [
+        [
+          -139.55999755859375,
+          -222.0519561767578,
+          0.5400000214576721
+        ],
+        [
+          -120.44000244140625,
+          -184.9480438232422,
+          3.284640073776245
+        ]
+      ],
+      "height": 2.7446,
+      "vertices": 184,
+      "faces": 119,
+      "triangles": 290,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 5688
+    },
+    {
+      "name": "排球场与网带",
+      "type": "MESH",
+      "bounds": [
+        [
+          -367.0,
+          3.5,
+          0.550000011920929
+        ],
+        [
+          -337.0,
+          27.5,
+          3.1500000953674316
+        ]
+      ],
+      "height": 2.6,
+      "vertices": 144,
+      "faces": 88,
+      "triangles": 240,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4608
+    },
+    {
+      "name": "北门1",
+      "type": "MESH",
+      "bounds": [
+        [
+          -131.5,
+          228.4250030517578,
+          0.550000011920929
+        ],
+        [
+          -100.9749984741211,
+          232.5,
+          7.75
+        ]
+      ],
+      "height": 7.2,
+      "vertices": 56,
+      "faces": 42,
+      "triangles": 84,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1680
+    },
+    {
+      "name": "北门1 · 校名",
+      "type": "FONT",
+      "bounds": [
+        [
+          -122.90144348144531,
+          231.77197265625,
+          6.48252010345459
+        ],
+        [
+          -115.17839050292969,
+          231.80799865722656,
+          7.410109996795654
+        ]
+      ],
+      "height": 0.9276,
+      "vertices": 21468,
+      "faces": 16029,
+      "triangles": 21396,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 514368
+    },
+    {
+      "name": "北门2",
+      "type": "MESH",
+      "bounds": [
+        [
+          91.5,
+          228.4250030517578,
+          0.550000011920929
+        ],
+        [
+          122.0250015258789,
+          232.5,
+          7.75
+        ]
+      ],
+      "height": 7.2,
+      "vertices": 56,
+      "faces": 42,
+      "triangles": 84,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1680
+    },
+    {
+      "name": "北门2 · 校名",
+      "type": "FONT",
+      "bounds": [
+        [
+          100.09855651855469,
+          231.77197265625,
+          6.48252010345459
+        ],
+        [
+          107.82160949707031,
+          231.80799865722656,
+          7.410109996795654
+        ]
+      ],
+      "height": 0.9276,
+      "vertices": 21468,
+      "faces": 16029,
+      "triangles": 21396,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 514368
+    },
+    {
+      "name": "南门",
+      "type": "MESH",
+      "bounds": [
+        [
+          -21.024999618530273,
+          -233.6999969482422,
+          0.5299999713897705
+        ],
+        [
+          18.5,
+          -227.3000030517578,
+          10.020000457763672
+        ]
+      ],
+      "height": 9.49,
+      "vertices": 88,
+      "faces": 66,
+      "triangles": 132,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2640
+    },
+    {
+      "name": "南门 · 校名",
+      "type": "FONT",
+      "bounds": [
+        [
+          -4.070980072021484,
+          -231.80799865722656,
+          8.329680442810059
+        ],
+        [
+          6.176919937133789,
+          -231.77197265625,
+          9.560529708862305
+        ]
+      ],
+      "height": 1.2308,
+      "vertices": 21468,
+      "faces": 16029,
+      "triangles": 21396,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 514368
+    },
+    {
+      "name": "东门",
+      "type": "MESH",
+      "bounds": [
+        [
+          403.92498779296875,
+          -31.524999618530273,
+          0.550000011920929
+        ],
+        [
+          408.0,
+          -1.0,
+          7.75
+        ]
+      ],
+      "height": 7.2,
+      "vertices": 56,
+      "faces": 42,
+      "triangles": 84,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1680
+    },
+    {
+      "name": "东门 · 校名",
+      "type": "FONT",
+      "bounds": [
+        [
+          407.2720031738281,
+          -17.321609497070312,
+          6.48252010345459
+        ],
+        [
+          407.3080139160156,
+          -9.598549842834473,
+          7.410109996795654
+        ]
+      ],
+      "height": 0.9276,
+      "vertices": 21468,
+      "faces": 16029,
+      "triangles": 21396,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 514368
+    },
+    {
+      "name": "西门",
+      "type": "MESH",
+      "bounds": [
+        [
+          -406.0,
+          37.0,
+          0.550000011920929
+        ],
+        [
+          -401.92498779296875,
+          67.5250015258789,
+          7.75
+        ]
+      ],
+      "height": 7.2,
+      "vertices": 56,
+      "faces": 42,
+      "triangles": 84,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1680
+    },
+    {
+      "name": "西门 · 校名",
+      "type": "FONT",
+      "bounds": [
+        [
+          -405.3080139160156,
+          45.59856033325195,
+          6.48252010345459
+        ],
+        [
+          -405.2720031738281,
+          53.32160949707031,
+          7.410109996795654
+        ]
+      ],
+      "height": 0.9276,
+      "vertices": 21468,
+      "faces": 16029,
+      "triangles": 21396,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 514368
+    },
+    {
+      "name": "光伏车棚与路灯",
+      "type": "MESH",
+      "bounds": [
+        [
+          -340.7750549316406,
+          -232.80001831054688,
+          0.2750000059604645
+        ],
+        [
+          357.0,
+          213.7999725341797,
+          7.809999942779541
+        ]
+      ],
+      "height": 7.535,
+      "vertices": 2288,
+      "faces": 1468,
+      "triangles": 3928,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 74592
+    },
+    {
+      "name": "校界与市政道路",
+      "type": "MESH",
+      "bounds": [
+        [
+          -465.0,
+          -285.0,
+          -6.900000095367432
+        ],
+        [
+          465.0,
+          285.0,
+          0.6100000143051147
+        ]
+      ],
+      "height": 7.51,
+      "vertices": 2568,
+      "faces": 1926,
+      "triangles": 3852,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 77040
+    },
+    {
+      "name": "环线与步道",
+      "type": "MESH",
+      "bounds": [
+        [
+          -393.0,
+          -220.5,
+          0.5899999737739563
+        ],
+        [
+          395.0,
+          220.5,
+          0.6299999952316284
+        ]
+      ],
+      "height": 0.04,
+      "vertices": 520,
+      "faces": 390,
+      "triangles": 780,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 15600
+    },
+    {
+      "name": "永怀湖 · 岛湾与北岸溪流",
+      "type": "MESH",
+      "bounds": [
+        [
+          -148.98387145996094,
+          -127.82765197753906,
+          0.5899999737739563
+        ],
+        [
+          -17.567720413208008,
+          190.3831329345703,
+          0.6029999852180481
+        ]
+      ],
+      "height": 0.013,
+      "vertices": 840,
+      "faces": 281,
+      "triangles": 838,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 20136
+    },
+    {
+      "name": "科研区景观水庭",
+      "type": "MESH",
+      "bounds": [
+        [
+          112.15670776367188,
+          -44.125,
+          0.5899999737739563
+        ],
+        [
+          142.28025817871094,
+          50.3413200378418,
+          0.6029999852180481
+        ]
+      ],
+      "height": 0.013,
+      "vertices": 216,
+      "faces": 73,
+      "triangles": 214,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 5160
+    },
+    {
+      "name": "乔木林带",
+      "type": "MESH",
+      "bounds": [
+        [
+          -402.456787109375,
+          -238.08534240722656,
+          0.2600100040435791
+        ],
+        [
+          401.8223876953125,
+          235.08534240722656,
+          12.147439956665039
+        ]
+      ],
+      "height": 11.8874,
+      "vertices": 457894,
+      "faces": 389938,
+      "triangles": 789584,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 14969736
+    },
+    {
+      "name": "无缝摄影棚背景",
+      "type": "MESH",
+      "bounds": [
+        [
+          -10000.0,
+          -10000.0,
+          -8.800000190734863
+        ],
+        [
+          10000.0,
+          10000.0,
+          -7.800000190734863
+        ]
+      ],
+      "height": 1.0,
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 240
+    },
+    {
+      "name": "WL · R | 护边",
+      "type": "MESH",
+      "bounds": [
+        [
+          -237.04800415039062,
+          25.45319938659668,
+          6.099999904632568
+        ],
+        [
+          -170.95675659179688,
+          91.14679718017578,
+          12.359000205993652
+        ]
+      ],
+      "height": 6.259,
+      "vertices": 5824,
+      "faces": 4032,
+      "triangles": 9408,
+      "duplicateTriangles": 2640,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 182784
+    },
+    {
+      "name": "WL · P | 基座与屋面",
+      "type": "MESH",
+      "bounds": [
+        [
+          -237.1385955810547,
+          25.424840927124023,
+          5.550000190734863
+        ],
+        [
+          -170.86842346191406,
+          91.17037963867188,
+          11.369999885559082
+        ]
+      ],
+      "height": 5.82,
+      "vertices": 134,
+      "faces": 95,
+      "triangles": 212,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4152
+    },
+    {
+      "name": "WL · B | 陶板与层间玻璃",
+      "type": "MESH",
+      "bounds": [
+        [
+          -225.30726623535156,
+          25.0,
+          0.6000000238418579
+        ],
+        [
+          -173.61146545410156,
+          63.95009994506836,
+          10.649999618530273
+        ]
+      ],
+      "height": 10.05,
+      "vertices": 1240,
+      "faces": 930,
+      "triangles": 1860,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 37200
+    },
+    {
+      "name": "WL · R | 花园与采光",
+      "type": "MESH",
+      "bounds": [
+        [
+          -237.0,
+          25.5,
+          6.099999904632568
+        ],
+        [
+          -171.0,
+          91.0999984741211,
+          11.35200023651123
+        ]
+      ],
+      "height": 5.252,
+      "vertices": 140,
+      "faces": 96,
+      "triangles": 228,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4416
+    },
+    {
+      "name": "WL · B | 梁柱",
+      "type": "MESH",
+      "bounds": [
+        [
+          -233.35000610351562,
+          30.149999618530273,
+          0.2800000011920929
+        ],
+        [
+          -183.64999389648438,
+          89.85001373291016,
+          10.225000381469727
+        ]
+      ],
+      "height": 9.945,
+      "vertices": 264,
+      "faces": 154,
+      "triangles": 484,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 8976
+    },
+    {
+      "name": "WL · R | 护边.001",
+      "type": "MESH",
+      "bounds": [
+        [
+          -219.20799255371094,
+          -50.54677963256836,
+          5.119999885559082
+        ],
+        [
+          -169.65675354003906,
+          25.54680061340332,
+          12.359000205993652
+        ]
+      ],
+      "height": 7.239,
+      "vertices": 5796,
+      "faces": 4014,
+      "triangles": 9360,
+      "duplicateTriangles": 2568,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 181872
+    },
+    {
+      "name": "WL · P | 基座与屋面.001",
+      "type": "MESH",
+      "bounds": [
+        [
+          -222.16000366210938,
+          -50.57516098022461,
+          0.5989999771118164
+        ],
+        [
+          -169.5602264404297,
+          25.527450561523438,
+          11.369999885559082
+        ]
+      ],
+      "height": 10.771,
+      "vertices": 696,
+      "faces": 512,
+      "triangles": 1064,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 21120
+    },
+    {
+      "name": "WL · B | 陶板与层间玻璃.001",
+      "type": "MESH",
+      "bounds": [
+        [
+          -205.48936462402344,
+          -46.0,
+          0.49000000953674316
+        ],
+        [
+          -170.50552368164062,
+          25.548189163208008,
+          10.649999618530273
+        ]
+      ],
+      "height": 10.16,
+      "vertices": 1686,
+      "faces": 1261,
+      "triangles": 2536,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 50664
+    },
+    {
+      "name": "WL · R | 花园与采光.001",
+      "type": "MESH",
+      "bounds": [
+        [
+          -207.0,
+          -51.68442153930664,
+          11.199999809265137
+        ],
+        [
+          -169.6999969482422,
+          27.629009246826172,
+          15.680000305175781
+        ]
+      ],
+      "height": 4.48,
+      "vertices": 1848,
+      "faces": 1368,
+      "triangles": 2808,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 55872
+    },
+    {
+      "name": "WL · B | 梁柱.001",
+      "type": "MESH",
+      "bounds": [
+        [
+          -222.14999389648438,
+          -46.849998474121094,
+          0.2150000035762787
+        ],
+        [
+          -172.60000610351562,
+          21.850000381469727,
+          11.074999809265137
+        ]
+      ],
+      "height": 10.86,
+      "vertices": 1584,
+      "faces": 948,
+      "triangles": 2856,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 53280
+    },
+    {
+      "name": "WL · R | 护边.002",
+      "type": "MESH",
+      "bounds": [
+        [
+          -218.04800415039062,
+          -76.54678344726562,
+          0.6800000071525574
+        ],
+        [
+          -170.95675659179688,
+          -49.45322036743164,
+          12.359000205993652
+        ]
+      ],
+      "height": 11.679,
+      "vertices": 4212,
+      "faces": 2916,
+      "triangles": 6804,
+      "duplicateTriangles": 1800,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 132192
+    },
+    {
+      "name": "WL · P | 基座与屋面.002",
+      "type": "MESH",
+      "bounds": [
+        [
+          -217.99000549316406,
+          -76.6229019165039,
+          0.5885699987411499
+        ],
+        [
+          -170.88800048828125,
+          -50.368919372558594,
+          11.369999885559082
+        ]
+      ],
+      "height": 10.7814,
+      "vertices": 318,
+      "faces": 235,
+      "triangles": 484,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 9624
+    },
+    {
+      "name": "WL · B | 陶板与层间玻璃.002",
+      "type": "MESH",
+      "bounds": [
+        [
+          -182.0,
+          -68.15802001953125,
+          0.4699999988079071
+        ],
+        [
+          -175.63592529296875,
+          -53.185001373291016,
+          11.550000190734863
+        ]
+      ],
+      "height": 11.08,
+      "vertices": 2456,
+      "faces": 1650,
+      "triangles": 4068,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 78288
+    },
+    {
+      "name": "WL · R | 花园与采光.002",
+      "type": "MESH",
+      "bounds": [
+        [
+          -206.10000610351562,
+          -76.5,
+          5.119999885559082
+        ],
+        [
+          -171.0,
+          -49.4393310546875,
+          13.0600004196167
+        ]
+      ],
+      "height": 7.94,
+      "vertices": 470,
+      "faces": 325,
+      "triangles": 760,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 14760
+    },
+    {
+      "name": "WL · B | 梁柱.002",
+      "type": "MESH",
+      "bounds": [
+        [
+          -382.3499450683594,
+          -73.8499984741211,
+          0.1599999964237213
+        ],
+        [
+          -175.60000610351562,
+          -52.150001525878906,
+          10.649999618530273
+        ]
+      ],
+      "height": 10.49,
+      "vertices": 600,
+      "faces": 362,
+      "triangles": 1076,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 20112
+    },
+    {
+      "name": "WL · R | 护边.003",
+      "type": "MESH",
+      "bounds": [
+        [
+          -197.04800415039062,
+          -138.54678344726562,
+          11.199999809265137
+        ],
+        [
+          -118.95675659179688,
+          -76.45321655273438,
+          12.359000205993652
+        ]
+      ],
+      "height": 1.159,
+      "vertices": 5408,
+      "faces": 3744,
+      "triangles": 8736,
+      "duplicateTriangles": 2448,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 169728
+    },
+    {
+      "name": "WL · P | 基座与屋面.003",
+      "type": "MESH",
+      "bounds": [
+        [
+          -197.13999938964844,
+          -138.62997436523438,
+          4.570000171661377
+        ],
+        [
+          -118.947998046875,
+          -76.41766357421875,
+          11.369999885559082
+        ]
+      ],
+      "height": 6.8,
+      "vertices": 176,
+      "faces": 120,
+      "triangles": 288,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 5568
+    },
+    {
+      "name": "WL · B | 陶板与层间玻璃.003",
+      "type": "MESH",
+      "bounds": [
+        [
+          -194.48341369628906,
+          -138.8424530029297,
+          0.49000000953674316
+        ],
+        [
+          -122.89716339111328,
+          -76.0,
+          10.649999618530273
+        ]
+      ],
+      "height": 10.16,
+      "vertices": 1978,
+      "faces": 1479,
+      "triangles": 2976,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 59448
+    },
+    {
+      "name": "WL · R | 花园与采光.003",
+      "type": "MESH",
+      "bounds": [
+        [
+          -197.0,
+          -139.00595092773438,
+          11.199999809265137
+        ],
+        [
+          -119.0,
+          -75.4757080078125,
+          14.680000305175781
+        ]
+      ],
+      "height": 3.48,
+      "vertices": 1204,
+      "faces": 888,
+      "triangles": 1836,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 36480
+    },
+    {
+      "name": "WL · B | 梁柱.003",
+      "type": "MESH",
+      "bounds": [
+        [
+          -195.39999389648438,
+          -134.85000610351562,
+          0.2800000011920929
+        ],
+        [
+          -130.60000610351562,
+          -79.1500015258789,
+          10.649999618530273
+        ]
+      ],
+      "height": 10.37,
+      "vertices": 1248,
+      "faces": 744,
+      "triangles": 2256,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 42048
+    },
+    {
+      "name": "WL · R | 护边.004",
+      "type": "MESH",
+      "bounds": [
+        [
+          -157.04800415039062,
+          -175.04678344726562,
+          0.6800000071525574
+        ],
+        [
+          -82.60675048828125,
+          -138.45321655273438,
+          12.359000205993652
+        ]
+      ],
+      "height": 11.679,
+      "vertices": 5096,
+      "faces": 3528,
+      "triangles": 8232,
+      "duplicateTriangles": 2256,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 159936
+    },
+    {
+      "name": "WL · P | 基座与屋面.004",
+      "type": "MESH",
+      "bounds": [
+        [
+          -157.1400146484375,
+          -174.96499633789062,
+          0.5785700082778931
+        ],
+        [
+          -82.59017944335938,
+          -138.36334228515625,
+          11.369999885559082
+        ]
+      ],
+      "height": 10.7914,
+      "vertices": 380,
+      "faces": 274,
+      "triangles": 592,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 11664
+    },
+    {
+      "name": "WL · B | 陶板与层间玻璃.004",
+      "type": "MESH",
+      "bounds": [
+        [
+          -156.20001220703125,
+          -165.99249267578125,
+          0.49000000953674316
+        ],
+        [
+          -82.5,
+          -138.06056213378906,
+          10.649999618530273
+        ]
+      ],
+      "height": 10.16,
+      "vertices": 2426,
+      "faces": 1805,
+      "triangles": 3668,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 73128
+    },
+    {
+      "name": "WL · R | 花园与采光.004",
+      "type": "MESH",
+      "bounds": [
+        [
+          -157.0,
+          -166.5,
+          11.199999809265137
+        ],
+        [
+          -82.56922149658203,
+          -137.88720703125,
+          11.800000190734863
+        ]
+      ],
+      "height": 0.6,
+      "vertices": 362,
+      "faces": 261,
+      "triangles": 564,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 11112
+    },
+    {
+      "name": "WL · B | 梁柱.004",
+      "type": "MESH",
+      "bounds": [
+        [
+          -155.39999389648438,
+          -175.0,
+          0.14000000059604645
+        ],
+        [
+          -84.60001373291016,
+          -142.14999389648438,
+          10.649999618530273
+        ]
+      ],
+      "height": 10.51,
+      "vertices": 1216,
+      "faces": 720,
+      "triangles": 2208,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 41088
+    },
+    {
+      "name": "WL · F | 廊桥栏杆",
+      "type": "MESH",
+      "bounds": [
+        [
+          -237.04800415039062,
+          -133.69677734375,
+          5.119999885559082
+        ],
+        [
+          -153.95675659179688,
+          18.69679069519043,
+          6.2789998054504395
+        ]
+      ],
+      "height": 1.159,
+      "vertices": 4576,
+      "faces": 3168,
+      "triangles": 7392,
+      "duplicateTriangles": 1920,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 143616
+    },
+    {
+      "name": "WL · F | 3号公寓",
+      "type": "MESH",
+      "bounds": [
+        [
+          -278.6400146484375,
+          -49.450008392333984,
+          0.2800000011920929
+        ],
+        [
+          -205.54481506347656,
+          -19.07529067993164,
+          38.209999084472656
+        ]
+      ],
+      "height": 37.93,
+      "vertices": 13144,
+      "faces": 9776,
+      "triangles": 19880,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 396288
+    },
+    {
+      "name": "WL · F | 2号公寓",
+      "type": "MESH",
+      "bounds": [
+        [
+          -265.6400146484375,
+          -100.45001220703125,
+          0.2800000011920929
+        ],
+        [
+          -200.13531494140625,
+          -70.2471923828125,
+          38.209999084472656
+        ]
+      ],
+      "height": 37.93,
+      "vertices": 12104,
+      "faces": 8996,
+      "triangles": 18320,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 365088
+    },
+    {
+      "name": "WL · F | 1号公寓",
+      "type": "MESH",
+      "bounds": [
+        [
+          -231.63999938964844,
+          -152.45001220703125,
+          0.2800000011920929
+        ],
+        [
+          -162.16981506347656,
+          -121.23165893554688,
+          38.209999084472656
+        ]
+      ],
+      "height": 37.93,
+      "vertices": 12744,
+      "faces": 9476,
+      "triangles": 19280,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 384288
+    },
+    {
+      "name": "WL · F | 8号公寓",
+      "type": "MESH",
+      "bounds": [
+        [
+          -275.0,
+          -0.09000000357627869,
+          0.2800000011920929
+        ],
+        [
+          -236.1999969482422,
+          35.5,
+          67.69999694824219
+        ]
+      ],
+      "height": 67.42,
+      "vertices": 3512,
+      "faces": 2580,
+      "triangles": 5376,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 106656
+    },
+    {
+      "name": "WL · 3号 · 首层门厅与裙座",
+      "type": "MESH",
+      "bounds": [
+        [
+          -277.92999267578125,
+          -49.5000114440918,
+          0.18000000715255737
+        ],
+        [
+          -206.2421875,
+          -20.734189987182617,
+          4.75
+        ]
+      ],
+      "height": 4.57,
+      "vertices": 2212,
+      "faces": 1654,
+      "triangles": 3328,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 66480
+    },
+    {
+      "name": "WL · 2号 · 首层门厅与裙座",
+      "type": "MESH",
+      "bounds": [
+        [
+          -264.92999267578125,
+          -100.50000762939453,
+          0.18000000715255737
+        ],
+        [
+          -200.8246612548828,
+          -71.88226318359375,
+          4.75
+        ]
+      ],
+      "height": 4.57,
+      "vertices": 2020,
+      "faces": 1510,
+      "triangles": 3040,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 60720
+    },
+    {
+      "name": "WL · 1号 · 首层门厅与裙座",
+      "type": "MESH",
+      "bounds": [
+        [
+          -230.92999267578125,
+          -152.5,
+          0.18000000715255737
+        ],
+        [
+          -162.85992431640625,
+          -122.868896484375,
+          4.75
+        ]
+      ],
+      "height": 4.57,
+      "vertices": 2116,
+      "faces": 1582,
+      "triangles": 3184,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 63600
+    },
+    {
+      "name": "WL · 8号 · 首层门厅与裙座",
+      "type": "MESH",
+      "bounds": [
+        [
+          -274.92999267578125,
+          -0.20000000298023224,
+          0.18000000715255737
+        ],
+        [
+          -238.07000732421875,
+          35.43000030517578,
+          5.0
+        ]
+      ],
+      "height": 4.82,
+      "vertices": 1792,
+      "faces": 1344,
+      "triangles": 2688,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 53760
+    },
+    {
+      "name": "WL · 4号 · 落地勒脚",
+      "type": "MESH",
+      "bounds": [
+        [
+          -292.25,
+          -209.75,
+          0.2800000011920929
+        ],
+        [
+          -251.75,
+          -173.25,
+          0.550000011920929
+        ]
+      ],
+      "height": 0.27,
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 240
+    },
+    {
+      "name": "WL · 5号 · 落地勒脚",
+      "type": "MESH",
+      "bounds": [
+        [
+          -350.25,
+          -157.75,
+          0.2800000011920929
+        ],
+        [
+          -313.75,
+          -123.25,
+          0.550000011920929
+        ]
+      ],
+      "height": 0.27,
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 240
+    },
+    {
+      "name": "WL · 6号 · 落地勒脚",
+      "type": "MESH",
+      "bounds": [
+        [
+          -371.25,
+          -97.75,
+          0.2800000011920929
+        ],
+        [
+          -333.75,
+          -64.25,
+          0.550000011920929
+        ]
+      ],
+      "height": 0.27,
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 240
+    },
+    {
+      "name": "WL · 7号 · 落地勒脚",
+      "type": "MESH",
+      "bounds": [
+        [
+          -352.25,
+          -34.75,
+          0.2800000011920929
+        ],
+        [
+          -311.75,
+          1.75,
+          0.550000011920929
+        ]
+      ],
+      "height": 0.27,
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 240
+    },
+    {
+      "name": "WL · G | 九章路与桥头",
+      "type": "MESH",
+      "bounds": [
+        [
+          -176.4250030517578,
+          -140.98843383789062,
+          0.4050000011920929
+        ],
+        [
+          -52.678260803222656,
+          84.32025146484375,
+          0.7049999833106995
+        ]
+      ],
+      "height": 0.3,
+      "vertices": 2600,
+      "faces": 1950,
+      "triangles": 3900,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 78000
+    },
+    {
+      "name": "WL · G | 桥头园路",
+      "type": "MESH",
+      "bounds": [
+        [
+          -172.0345001220703,
+          -128.72189331054688,
+          0.1899999976158142
+        ],
+        [
+          -79.48757934570312,
+          64.82135772705078,
+          0.9900000095367432
+        ]
+      ],
+      "height": 0.8,
+      "vertices": 1204,
+      "faces": 898,
+      "triangles": 1816,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 36240
+    },
+    {
+      "name": "WL · G | 广场及种植带",
+      "type": "MESH",
+      "bounds": [
+        [
+          -222.0,
+          -173.5,
+          0.3199999928474426
+        ],
+        [
+          -84.0,
+          -15.00648021697998,
+          1.3300000429153442
+        ]
+      ],
+      "height": 1.01,
+      "vertices": 774,
+      "faces": 577,
+      "triangles": 1168,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 23304
+    },
+    {
+      "name": "62 · 01 楼宇连续勒脚",
+      "type": "MESH",
+      "bounds": [
+        [
+          -233.25,
+          -204.75,
+          0.23999999463558197
+        ],
+        [
+          357.25,
+          208.75,
+          0.550000011920929
+        ]
+      ],
+      "height": 0.31,
+      "vertices": 468,
+      "faces": 658,
+      "triangles": 892,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 16320
+    },
+    {
+      "name": "62 · 02 场馆基础",
+      "type": "MESH",
+      "bounds": [
+        [
+          -355.260009765625,
+          -222.0,
+          0.25
+        ],
+        [
+          -120.5,
+          215.95501708984375,
+          0.5400000214576721
+        ]
+      ],
+      "height": 0.29,
+      "vertices": 388,
+      "faces": 546,
+      "triangles": 740,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 13536
+    },
+    {
+      "name": "62 · 03 跑道与场坪垫层",
+      "type": "MESH",
+      "bounds": [
+        [
+          -355.260009765625,
+          35.04499816894531,
+          0.5400000214576721
+        ],
+        [
+          -258.739990234375,
+          215.9550018310547,
+          0.5498999953269958
+        ]
+      ],
+      "height": 0.0099,
+      "vertices": 324,
+      "faces": 482,
+      "triangles": 644,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 11616
+    },
+    {
+      "name": "62 · 04 水庭及湖底",
+      "type": "MESH",
+      "bounds": [
+        [
+          -148.0,
+          -126.8280029296875,
+          0.23999999463558197
+        ],
+        [
+          141.281005859375,
+          189.4219970703125,
+          0.6029000282287598
+        ]
+      ],
+      "height": 0.3629,
+      "vertices": 704,
+      "faces": 1048,
+      "triangles": 1400,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 25248
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.58",
+      "type": "MESH",
+      "bounds": [
+        [
+          -357.5,
+          -210.39999389648438,
+          0.25999999046325684
+        ],
+        [
+          337.5,
+          176.1999969482422,
+          0.5799999833106995
+        ]
+      ],
+      "height": 0.32,
+      "vertices": 220,
+      "faces": 238,
+      "triangles": 348,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 6816
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.57",
+      "type": "MESH",
+      "bounds": [
+        [
+          -357.8999938964844,
+          -213.0,
+          0.25999999046325684
+        ],
+        [
+          337.8999938964844,
+          176.0,
+          0.5699999928474426
+        ]
+      ],
+      "height": 0.31,
+      "vertices": 176,
+      "faces": 176,
+      "triangles": 264,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 5280
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.575",
+      "type": "MESH",
+      "bounds": [
+        [
+          -49.900001525878906,
+          53.5,
+          0.25999999046325684
+        ],
+        [
+          -15.100000381469727,
+          199.5,
+          0.574999988079071
+        ]
+      ],
+      "height": 0.315,
+      "vertices": 96,
+      "faces": 96,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2880
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.555",
+      "type": "MESH",
+      "bounds": [
+        [
+          -51.70000076293945,
+          63.0,
+          0.25999999046325684
+        ],
+        [
+          -13.300000190734863,
+          196.0,
+          0.5550000071525574
+        ]
+      ],
+      "height": 0.295,
+      "vertices": 192,
+      "faces": 192,
+      "triangles": 288,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 5760
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.5",
+      "type": "MESH",
+      "bounds": [
+        [
+          -340.1099853515625,
+          -213.61000061035156,
+          0.25999999046325684
+        ],
+        [
+          352.1199951171875,
+          207.61000061035156,
+          0.5
+        ]
+      ],
+      "height": 0.24,
+      "vertices": 2288,
+      "faces": 2980,
+      "triangles": 4124,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 76944
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.55",
+      "type": "MESH",
+      "bounds": [
+        [
+          -406.0,
+          -232.5,
+          0.25999999046325684
+        ],
+        [
+          408.0,
+          232.5,
+          0.550000011920929
+        ]
+      ],
+      "height": 0.29,
+      "vertices": 152,
+      "faces": 152,
+      "triangles": 228,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4560
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.53",
+      "type": "MESH",
+      "bounds": [
+        [
+          -9.850000381469727,
+          -232.1999969482422,
+          0.25999999046325684
+        ],
+        [
+          11.850000381469727,
+          -228.8000030517578,
+          0.5299999713897705
+        ]
+      ],
+      "height": 0.27,
+      "vertices": 16,
+      "faces": 16,
+      "triangles": 24,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 480
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.6",
+      "type": "MESH",
+      "bounds": [
+        [
+          -225.3070068359375,
+          25.0,
+          0.25999999046325684
+        ],
+        [
+          -173.61099243164062,
+          63.95000076293945,
+          0.6000000238418579
+        ]
+      ],
+      "height": 0.34,
+      "vertices": 1248,
+      "faces": 1268,
+      "triangles": 1892,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 37680
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.49",
+      "type": "MESH",
+      "bounds": [
+        [
+          -205.0,
+          -165.5,
+          0.25999999046325684
+        ],
+        [
+          -83.0,
+          25.5,
+          0.49000000953674316
+        ]
+      ],
+      "height": 0.23,
+      "vertices": 114,
+      "faces": 163,
+      "triangles": 220,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4008
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.48",
+      "type": "MESH",
+      "bounds": [
+        [
+          -172.03399658203125,
+          -55.7760009765625,
+          0.25999999046325684
+        ],
+        [
+          -139.0,
+          -46.36800003051758,
+          0.47999998927116394
+        ]
+      ],
+      "height": 0.22,
+      "vertices": 64,
+      "faces": 92,
+      "triangles": 124,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2256
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.51",
+      "type": "MESH",
+      "bounds": [
+        [
+          -149.0,
+          -53.5,
+          0.25999999046325684
+        ],
+        [
+          -133.0,
+          -40.5,
+          0.5099999904632568
+        ]
+      ],
+      "height": 0.25,
+      "vertices": 8,
+      "faces": 8,
+      "triangles": 12,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 240
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.488",
+      "type": "MESH",
+      "bounds": [
+        [
+          -152.1020050048828,
+          -49.23500061035156,
+          0.25999999046325684
+        ],
+        [
+          -133.61099243164062,
+          64.82099914550781,
+          0.4880000054836273
+        ]
+      ],
+      "height": 0.228,
+      "vertices": 96,
+      "faces": 140,
+      "triangles": 188,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 3408
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.496",
+      "type": "MESH",
+      "bounds": [
+        [
+          -145.18499755859375,
+          -128.7220001220703,
+          0.25999999046325684
+        ],
+        [
+          -79.48799896240234,
+          -51.90700149536133,
+          0.4959999918937683
+        ]
+      ],
+      "height": 0.236,
+      "vertices": 80,
+      "faces": 116,
+      "triangles": 156,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2832
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.504",
+      "type": "MESH",
+      "bounds": [
+        [
+          -159.31399536132812,
+          -96.3489990234375,
+          0.25999999046325684
+        ],
+        [
+          -104.73699951171875,
+          -48.32899856567383,
+          0.5040000081062317
+        ]
+      ],
+      "height": 0.244,
+      "vertices": 80,
+      "faces": 116,
+      "triangles": 156,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2832
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.474",
+      "type": "MESH",
+      "bounds": [
+        [
+          -222.0,
+          -76.5,
+          0.25999999046325684
+        ],
+        [
+          -174.0,
+          -44.5,
+          0.4740000069141388
+        ]
+      ],
+      "height": 0.214,
+      "vertices": 14,
+      "faces": 17,
+      "triangles": 24,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 456
+    },
+    {
+      "name": "62 · 05 门廊及散水 0.492",
+      "type": "MESH",
+      "bounds": [
+        [
+          -159.0,
+          -173.5,
+          0.25999999046325684
+        ],
+        [
+          -84.0,
+          -146.5,
+          0.492000013589859
+        ]
+      ],
+      "height": 0.232,
+      "vertices": 16,
+      "faces": 20,
+      "triangles": 28,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 528
+    },
+    {
+      "name": "62 · 光伏停车棚回退及净空",
+      "type": "MESH",
+      "bounds": [
+        [
+          -113.0,
+          -207.5,
+          0.23999999463558197
+        ],
+        [
+          316.6000061035156,
+          176.5,
+          3.2799999713897705
+        ]
+      ],
+      "height": 3.04,
+      "vertices": 1080,
+      "faces": 634,
+      "triangles": 1972,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 36624
+    },
+    {
+      "name": "62 · 06 支路路缘",
+      "type": "MESH",
+      "bounds": [
+        [
+          -434.3699951171875,
+          -258.8699951171875,
+          0.23499999940395355
+        ],
+        [
+          434.3699951171875,
+          258.8699951171875,
+          0.5149999856948853
+        ]
+      ],
+      "height": 0.28,
+      "vertices": 10528,
+      "faces": 15788,
+      "triangles": 21052,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 378960
+    },
+    {
+      "name": "62 · 07 连续人行道",
+      "type": "MESH",
+      "bounds": [
+        [
+          -339.0,
+          -222.4499969482422,
+          0.23499999940395355
+        ],
+        [
+          359.114990234375,
+          215.5229949951172,
+          0.5609999895095825
+        ]
+      ],
+      "height": 0.326,
+      "vertices": 2248,
+      "faces": 3264,
+      "triangles": 4388,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 79632
+    },
+    {
+      "name": "62 · 08 校园路面",
+      "type": "MESH",
+      "bounds": [
+        [
+          -433.0,
+          -257.5,
+          0.23000000417232513
+        ],
+        [
+          433.0,
+          257.5,
+          0.5540000200271606
+        ]
+      ],
+      "height": 0.324,
+      "vertices": 2624,
+      "faces": 3972,
+      "triangles": 5284,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 94896
+    },
+    {
+      "name": "62 · 09 北湖车行跨水段0",
+      "type": "MESH",
+      "bounds": [
+        [
+          -141.0,
+          77.00499725341797,
+          0.17399999499320984
+        ],
+        [
+          -132.0,
+          85.27300262451172,
+          1.2400000095367432
+        ]
+      ],
+      "height": 1.066,
+      "vertices": 12,
+      "faces": 14,
+      "triangles": 20,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 384
+    },
+    {
+      "name": "62 · 09 北湖车行跨水段1",
+      "type": "MESH",
+      "bounds": [
+        [
+          -132.0,
+          73.84200286865234,
+          0.8600000143051147
+        ],
+        [
+          -93.0,
+          84.53399658203125,
+          1.2400000095367432
+        ]
+      ],
+      "height": 0.38,
+      "vertices": 24,
+      "faces": 32,
+      "triangles": 44,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 816
+    },
+    {
+      "name": "62 · 09 北湖车行跨水段2",
+      "type": "MESH",
+      "bounds": [
+        [
+          -93.0,
+          73.44100189208984,
+          0.17399999499320984
+        ],
+        [
+          -85.0,
+          81.35600280761719,
+          1.2400000095367432
+        ]
+      ],
+      "height": 1.066,
+      "vertices": 12,
+      "faces": 14,
+      "triangles": 20,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 384
+    },
+    {
+      "name": "62 · 过街标线衬底",
+      "type": "MESH",
+      "bounds": [
+        [
+          -393.0,
+          -220.5,
+          0.550000011920929
+        ],
+        [
+          395.0,
+          220.5,
+          0.5899999737739563
+        ]
+      ],
+      "height": 0.04,
+      "vertices": 520,
+      "faces": 390,
+      "triangles": 780,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 15600
+    },
+    {
+      "name": "62 · 架空连廊 01 桥箱",
+      "type": "MESH",
+      "bounds": [
+        [
+          156.83999633789062,
+          118.58100128173828,
+          4.940000057220459
+        ],
+        [
+          211.16000366210938,
+          147.1009979248047,
+          5.349999904632568
+        ]
+      ],
+      "height": 0.41,
+      "vertices": 116,
+      "faces": 170,
+      "triangles": 228,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4128
+    },
+    {
+      "name": "62 · 架空连廊 01 步面",
+      "type": "MESH",
+      "bounds": [
+        [
+          156.83999633789062,
+          119.87699890136719,
+          5.349999904632568
+        ],
+        [
+          211.16000366210938,
+          145.8070068359375,
+          5.519999980926514
+        ]
+      ],
+      "height": 0.17,
+      "vertices": 108,
+      "faces": 158,
+      "triangles": 212,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 3840
+    },
+    {
+      "name": "62 · 架空连廊 01 绿带",
+      "type": "MESH",
+      "bounds": [
+        [
+          156.83999633789062,
+          121.37200164794922,
+          5.519999980926514
+        ],
+        [
+          209.3719940185547,
+          144.31500244140625,
+          5.610000133514404
+        ]
+      ],
+      "height": 0.09,
+      "vertices": 96,
+      "faces": 140,
+      "triangles": 188,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 3408
+    },
+    {
+      "name": "62 · 架空连廊 01 收边",
+      "type": "MESH",
+      "bounds": [
+        [
+          156.0019989013672,
+          119.12000274658203,
+          5.260000228881836
+        ],
+        [
+          211.9980010986328,
+          145.96200561523438,
+          5.349999904632568
+        ]
+      ],
+      "height": 0.09,
+      "vertices": 76,
+      "faces": 106,
+      "triangles": 144,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2640
+    },
+    {
+      "name": "62 · 架空连廊 01 门槛",
+      "type": "MESH",
+      "bounds": [
+        [
+          156.0019989013672,
+          122.46299743652344,
+          5.349999904632568
+        ],
+        [
+          211.9980010986328,
+          141.97300720214844,
+          5.519999980926514
+        ]
+      ],
+      "height": 0.17,
+      "vertices": 48,
+      "faces": 64,
+      "triangles": 88,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1632
+    },
+    {
+      "name": "62 · 架空连廊 02 桥箱",
+      "type": "MESH",
+      "bounds": [
+        [
+          209.44000244140625,
+          53.34000015258789,
+          4.940000057220459
+        ],
+        [
+          230.36900329589844,
+          99.66000366210938,
+          5.349999904632568
+        ]
+      ],
+      "height": 0.41,
+      "vertices": 98,
+      "faces": 143,
+      "triangles": 192,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 3480
+    },
+    {
+      "name": "62 · 架空连廊 02 步面",
+      "type": "MESH",
+      "bounds": [
+        [
+          210.7570037841797,
+          53.34000015258789,
+          5.349999904632568
+        ],
+        [
+          229.01300048828125,
+          99.66000366210938,
+          5.519999980926514
+        ]
+      ],
+      "height": 0.17,
+      "vertices": 88,
+      "faces": 128,
+      "triangles": 172,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 3120
+    },
+    {
+      "name": "62 · 架空连廊 02 绿带",
+      "type": "MESH",
+      "bounds": [
+        [
+          212.53700256347656,
+          54.61000061035156,
+          5.519999980926514
+        ],
+        [
+          227.3159942626953,
+          99.66000366210938,
+          5.610000133514404
+        ]
+      ],
+      "height": 0.09,
+      "vertices": 78,
+      "faces": 113,
+      "triangles": 152,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2760
+    },
+    {
+      "name": "62 · 架空连廊 02 收边",
+      "type": "MESH",
+      "bounds": [
+        [
+          208.02000427246094,
+          52.50199890136719,
+          5.260000228881836
+        ],
+        [
+          231.67100524902344,
+          100.49800109863281,
+          5.349999904632568
+        ]
+      ],
+      "height": 0.09,
+      "vertices": 78,
+      "faces": 109,
+      "triangles": 148,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2712
+    },
+    {
+      "name": "62 · 架空连廊 02 门槛",
+      "type": "MESH",
+      "bounds": [
+        [
+          211.2899932861328,
+          52.50199890136719,
+          5.349999904632568
+        ],
+        [
+          228.5,
+          100.49800109863281,
+          5.519999980926514
+        ]
+      ],
+      "height": 0.17,
+      "vertices": 48,
+      "faces": 64,
+      "triangles": 88,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1632
+    },
+    {
+      "name": "62 · 架空连廊 03 桥箱",
+      "type": "MESH",
+      "bounds": [
+        [
+          175.2259979248047,
+          -118.25,
+          4.940000057220459
+        ],
+        [
+          221.66000366210938,
+          -31.02199935913086,
+          5.349999904632568
+        ]
+      ],
+      "height": 0.41,
+      "vertices": 124,
+      "faces": 182,
+      "triangles": 244,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4416
+    },
+    {
+      "name": "62 · 架空连廊 03 步面",
+      "type": "MESH",
+      "bounds": [
+        [
+          176.52499389648438,
+          -116.91600036621094,
+          5.349999904632568
+        ],
+        [
+          221.66000366210938,
+          -32.369998931884766,
+          5.519999980926514
+        ]
+      ],
+      "height": 0.17,
+      "vertices": 120,
+      "faces": 176,
+      "triangles": 236,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4272
+    },
+    {
+      "name": "62 · 架空连廊 03 绿带",
+      "type": "MESH",
+      "bounds": [
+        [
+          178.02499389648438,
+          -115.37699890136719,
+          5.519999980926514
+        ],
+        [
+          221.66000366210938,
+          -34.34600067138672,
+          5.610000133514404
+        ]
+      ],
+      "height": 0.09,
+      "vertices": 106,
+      "faces": 155,
+      "triangles": 208,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 3768
+    },
+    {
+      "name": "62 · 架空连廊 03 收边",
+      "type": "MESH",
+      "bounds": [
+        [
+          201.16000366210938,
+          -119.66899871826172,
+          5.260000228881836
+        ],
+        [
+          222.30599975585938,
+          -29.628000259399414,
+          5.349999904632568
+        ]
+      ],
+      "height": 0.09,
+      "vertices": 220,
+      "faces": 322,
+      "triangles": 432,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 7824
+    },
+    {
+      "name": "62 · 架空连廊 03 门槛",
+      "type": "MESH",
+      "bounds": [
+        [
+          201.16000366210938,
+          -116.3550033569336,
+          5.349999904632568
+        ],
+        [
+          221.947998046875,
+          -32.91699981689453,
+          5.519999980926514
+        ]
+      ],
+      "height": 0.17,
+      "vertices": 86,
+      "faces": 121,
+      "triangles": 164,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 3000
+    },
+    {
+      "name": "62 · 架空连廊 04 桥箱",
+      "type": "MESH",
+      "bounds": [
+        [
+          135.83999633789062,
+          -164.58799743652344,
+          4.940000057220459
+        ],
+        [
+          208.66000366210938,
+          -130.1699981689453,
+          5.349999904632568
+        ]
+      ],
+      "height": 0.41,
+      "vertices": 128,
+      "faces": 188,
+      "triangles": 252,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4560
+    },
+    {
+      "name": "62 · 架空连廊 04 步面",
+      "type": "MESH",
+      "bounds": [
+        [
+          135.83999633789062,
+          -162.88699340820312,
+          5.349999904632568
+        ],
+        [
+          208.66000366210938,
+          -131.46800231933594,
+          5.519999980926514
+        ]
+      ],
+      "height": 0.17,
+      "vertices": 142,
+      "faces": 209,
+      "triangles": 280,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 5064
+    },
+    {
+      "name": "62 · 架空连廊 04 绿带",
+      "type": "MESH",
+      "bounds": [
+        [
+          135.83999633789062,
+          -160.7830047607422,
+          5.519999980926514
+        ],
+        [
+          208.66000366210938,
+          -132.96400451660156,
+          5.610000133514404
+        ]
+      ],
+      "height": 0.09,
+      "vertices": 116,
+      "faces": 170,
+      "triangles": 228,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4128
+    },
+    {
+      "name": "62 · 架空连廊 04 收边",
+      "type": "MESH",
+      "bounds": [
+        [
+          135.0019989013672,
+          -166.0070037841797,
+          5.260000228881836
+        ],
+        [
+          208.947998046875,
+          -148.6280059814453,
+          5.349999904632568
+        ]
+      ],
+      "height": 0.09,
+      "vertices": 182,
+      "faces": 265,
+      "triangles": 356,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 6456
+    },
+    {
+      "name": "62 · 架空连廊 04 门槛",
+      "type": "MESH",
+      "bounds": [
+        [
+          135.0019989013672,
+          -162.2010040283203,
+          5.349999904632568
+        ],
+        [
+          208.947998046875,
+          -152.79400634765625,
+          5.519999980926514
+        ]
+      ],
+      "height": 0.17,
+      "vertices": 68,
+      "faces": 94,
+      "triangles": 128,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2352
+    },
+    {
+      "name": "62 · 架空连廊 05 桥箱",
+      "type": "MESH",
+      "bounds": [
+        [
+          107.83999633789062,
+          8.01099967956543,
+          4.940000057220459
+        ],
+        [
+          206.16299438476562,
+          35.3650016784668,
+          5.349999904632568
+        ]
+      ],
+      "height": 0.41,
+      "vertices": 158,
+      "faces": 233,
+      "triangles": 312,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 5640
+    },
+    {
+      "name": "62 · 架空连廊 05 步面",
+      "type": "MESH",
+      "bounds": [
+        [
+          107.83999633789062,
+          9.317999839782715,
+          5.349999904632568
+        ],
+        [
+          206.16000366210938,
+          34.11000061035156,
+          5.519999980926514
+        ]
+      ],
+      "height": 0.17,
+      "vertices": 148,
+      "faces": 218,
+      "triangles": 292,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 5280
+    },
+    {
+      "name": "62 · 架空连廊 05 绿带",
+      "type": "MESH",
+      "bounds": [
+        [
+          107.83999633789062,
+          10.824000358581543,
+          5.519999980926514
+        ],
+        [
+          205.7449951171875,
+          31.76099967956543,
+          5.610000133514404
+        ]
+      ],
+      "height": 0.09,
+      "vertices": 140,
+      "faces": 206,
+      "triangles": 276,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4992
+    },
+    {
+      "name": "62 · 架空连廊 05 收边",
+      "type": "MESH",
+      "bounds": [
+        [
+          107.00199890136719,
+          6.591000080108643,
+          5.260000228881836
+        ],
+        [
+          207.58200073242188,
+          36.44200134277344,
+          5.349999904632568
+        ]
+      ],
+      "height": 0.09,
+      "vertices": 128,
+      "faces": 184,
+      "triangles": 248,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4512
+    },
+    {
+      "name": "62 · 架空连廊 05 门槛",
+      "type": "MESH",
+      "bounds": [
+        [
+          107.00199890136719,
+          9.82800006866455,
+          5.349999904632568
+        ],
+        [
+          206.9980010986328,
+          33.6870002746582,
+          5.519999980926514
+        ]
+      ],
+      "height": 0.17,
+      "vertices": 50,
+      "faces": 67,
+      "triangles": 92,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1704
+    },
+    {
+      "name": "62 · 架空连廊 06 桥箱",
+      "type": "MESH",
+      "bounds": [
+        [
+          62.724998474121094,
+          -111.66000366210938,
+          4.940000057220459
+        ],
+        [
+          89.8499984741211,
+          -63.34000015258789,
+          5.349999904632568
+        ]
+      ],
+      "height": 0.41,
+      "vertices": 124,
+      "faces": 182,
+      "triangles": 244,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4416
+    },
+    {
+      "name": "62 · 架空连廊 06 步面",
+      "type": "MESH",
+      "bounds": [
+        [
+          64.0250015258789,
+          -111.66000366210938,
+          5.349999904632568
+        ],
+        [
+          88.53800201416016,
+          -63.34000015258789,
+          5.519999980926514
+        ]
+      ],
+      "height": 0.17,
+      "vertices": 116,
+      "faces": 170,
+      "triangles": 228,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 4128
+    },
+    {
+      "name": "62 · 架空连廊 06 绿带",
+      "type": "MESH",
+      "bounds": [
+        [
+          65.5250015258789,
+          -111.66000366210938,
+          5.519999980926514
+        ],
+        [
+          86.53900146484375,
+          -63.34000015258789,
+          5.610000133514404
+        ]
+      ],
+      "height": 0.09,
+      "vertices": 110,
+      "faces": 161,
+      "triangles": 216,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 3912
+    },
+    {
+      "name": "62 · 架空连廊 06 收边",
+      "type": "MESH",
+      "bounds": [
+        [
+          72.12000274658203,
+          -112.49800109863281,
+          5.260000228881836
+        ],
+        [
+          91.19999694824219,
+          -62.50199890136719,
+          5.349999904632568
+        ]
+      ],
+      "height": 0.09,
+      "vertices": 180,
+      "faces": 274,
+      "triangles": 364,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 6528
+    },
+    {
+      "name": "62 · 架空连廊 06 门槛",
+      "type": "MESH",
+      "bounds": [
+        [
+          76.53900146484375,
+          -112.49800109863281,
+          5.349999904632568
+        ],
+        [
+          87.37799835205078,
+          -62.50199890136719,
+          5.519999980926514
+        ]
+      ],
+      "height": 0.17,
+      "vertices": 88,
+      "faces": 128,
+      "triangles": 172,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 3120
+    },
+    {
+      "name": "62 · 架空连廊 01 托梁与桥墩",
+      "type": "MESH",
+      "bounds": [
+        [
+          156.84002685546875,
+          118.9040298461914,
+          0.23999999463558197
+        ],
+        [
+          211.15997314453125,
+          146.7823486328125,
+          6.489999771118164
+        ]
+      ],
+      "height": 6.25,
+      "vertices": 3624,
+      "faces": 2412,
+      "triangles": 6048,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 116064
+    },
+    {
+      "name": "62 · 架空连廊 02 托梁与桥墩",
+      "type": "MESH",
+      "bounds": [
+        [
+          209.8250274658203,
+          53.34000015258789,
+          0.23999999463558197
+        ],
+        [
+          229.9649658203125,
+          99.66000366210938,
+          6.489999771118164
+        ]
+      ],
+      "height": 6.25,
+      "vertices": 2600,
+      "faces": 1720,
+      "triangles": 4360,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 83520
+    },
+    {
+      "name": "62 · 架空连廊 03 托梁与桥墩",
+      "type": "MESH",
+      "bounds": [
+        [
+          175.5616455078125,
+          -117.82039642333984,
+          0.23999999463558197
+        ],
+        [
+          221.65997314453125,
+          -31.4522705078125,
+          6.489999771118164
+        ]
+      ],
+      "height": 6.25,
+      "vertices": 4888,
+      "faces": 3192,
+      "triangles": 8280,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 158016
+    },
+    {
+      "name": "62 · 架空连廊 04 托梁与桥墩",
+      "type": "MESH",
+      "bounds": [
+        [
+          135.84002685546875,
+          -163.66552734375,
+          0.23999999463558197
+        ],
+        [
+          208.65997314453125,
+          -130.49771118164062,
+          6.489999771118164
+        ]
+      ],
+      "height": 6.25,
+      "vertices": 3888,
+      "faces": 2548,
+      "triangles": 6568,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 125472
+    },
+    {
+      "name": "62 · 架空连廊 05 托梁与桥墩",
+      "type": "MESH",
+      "bounds": [
+        [
+          107.84002685546875,
+          8.363069534301758,
+          0.23999999463558197
+        ],
+        [
+          206.15997314453125,
+          35.1137809753418,
+          6.489999771118164
+        ]
+      ],
+      "height": 6.25,
+      "vertices": 4920,
+      "faces": 3236,
+      "triangles": 8288,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 158496
+    },
+    {
+      "name": "62 · 架空连廊 06 托梁与桥墩",
+      "type": "MESH",
+      "bounds": [
+        [
+          63.060211181640625,
+          -111.66000366210938,
+          0.23999999463558197
+        ],
+        [
+          88.84298706054688,
+          -63.34000015258789,
+          6.489999771118164
+        ]
+      ],
+      "height": 6.25,
+      "vertices": 3184,
+      "faces": 2128,
+      "triangles": 5296,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 101760
+    },
+    {
+      "name": "62 · 北湖车行跨水桥墩及护栏",
+      "type": "MESH",
+      "bounds": [
+        [
+          -141.05499267578125,
+          72.41030883789062,
+          0.23999999463558197
+        ],
+        [
+          -84.94500732421875,
+          85.32499694824219,
+          2.380000114440918
+        ]
+      ],
+      "height": 2.14,
+      "vertices": 1600,
+      "faces": 984,
+      "triangles": 2832,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 53184
+    },
+    {
+      "name": "62 · 思佩桥 | 主跨与桥台",
+      "type": "MESH",
+      "bounds": [
+        [
+          -144.24609375,
+          -53.137939453125,
+          0.08500000089406967
+        ],
+        [
+          -73.75389862060547,
+          -33.862060546875,
+          3.5399999618530273
+        ]
+      ],
+      "height": 3.455,
+      "vertices": 4960,
+      "faces": 3316,
+      "triangles": 8248,
+      "duplicateTriangles": 56,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 158496
+    },
+    {
+      "name": "62 · 北湖桥 | 主跨与桥台",
+      "type": "MESH",
+      "bounds": [
+        [
+          -143.4901123046875,
+          80.32032775878906,
+          0.08500000089406967
+        ],
+        [
+          -88.5098876953125,
+          92.67967224121094,
+          2.8399999141693115
+        ]
+      ],
+      "height": 2.755,
+      "vertices": 4344,
+      "faces": 2948,
+      "triangles": 7136,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 137760
+    },
+    {
+      "name": "62 · 宿舍接台 8",
+      "type": "MESH",
+      "bounds": [
+        [
+          -237.0,
+          14.25,
+          4.659999847412109
+        ],
+        [
+          -201.1580047607422,
+          18.75,
+          5.119999885559082
+        ]
+      ],
+      "height": 0.46,
+      "vertices": 8,
+      "faces": 8,
+      "triangles": 12,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 240
+    },
+    {
+      "name": "62 · 宿舍接台 3",
+      "type": "MESH",
+      "bounds": [
+        [
+          -209.72300720214844,
+          -31.75,
+          4.659999847412109
+        ],
+        [
+          -206.10699462890625,
+          -27.25,
+          5.119999885559082
+        ]
+      ],
+      "height": 0.46,
+      "vertices": 8,
+      "faces": 8,
+      "triangles": 12,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 240
+    },
+    {
+      "name": "62 · 宿舍接台 2",
+      "type": "MESH",
+      "bounds": [
+        [
+          -204.843994140625,
+          -82.75,
+          4.659999847412109
+        ],
+        [
+          -197.0,
+          -78.25,
+          5.119999885559082
+        ]
+      ],
+      "height": 0.46,
+      "vertices": 8,
+      "faces": 8,
+      "triangles": 12,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 240
+    },
+    {
+      "name": "62 · 宿舍接台 1",
+      "type": "MESH",
+      "bounds": [
+        [
+          -166.83299255371094,
+          -133.75,
+          4.659999847412109
+        ],
+        [
+          -157.0,
+          -129.25,
+          5.119999885559082
+        ]
+      ],
+      "height": 0.46,
+      "vertices": 10,
+      "faces": 11,
+      "triangles": 16,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 312
+    },
+    {
+      "name": "62 · 活动中心接缝",
+      "type": "MESH",
+      "bounds": [
+        [
+          -82.6500015258789,
+          -164.5,
+          5.045000076293945
+        ],
+        [
+          -82.0,
+          -154.5,
+          5.119999885559082
+        ]
+      ],
+      "height": 0.075,
+      "vertices": 8,
+      "faces": 8,
+      "triangles": 12,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 240
+    },
+    {
+      "name": "62 · 活动中心上层接缝",
+      "type": "MESH",
+      "bounds": [
+        [
+          -82.6500015258789,
+          -164.5,
+          11.125
+        ],
+        [
+          -82.0,
+          -154.5,
+          11.199999809265137
+        ]
+      ],
+      "height": 0.075,
+      "vertices": 8,
+      "faces": 8,
+      "triangles": 12,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 240
+    },
+    {
+      "name": "62 · 8号外廊梁",
+      "type": "MESH",
+      "bounds": [
+        [
+          -236.47500610351562,
+          14.08650016784668,
+          0.23999999463558197
+        ],
+        [
+          -201.22816467285156,
+          18.91349983215332,
+          6.260000228881836
+        ]
+      ],
+      "height": 6.02,
+      "vertices": 1040,
+      "faces": 636,
+      "triangles": 1848,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 34656
+    },
+    {
+      "name": "62 · 3号外廊梁",
+      "type": "MESH",
+      "bounds": [
+        [
+          -209.15963745117188,
+          -31.75,
+          4.400000095367432
+        ],
+        [
+          -206.16929626464844,
+          -27.25,
+          6.260000228881836
+        ]
+      ],
+      "height": 1.86,
+      "vertices": 112,
+      "faces": 76,
+      "triangles": 184,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 3552
+    },
+    {
+      "name": "62 · 2号外廊梁",
+      "type": "MESH",
+      "bounds": [
+        [
+          -204.27374267578125,
+          -82.91352081298828,
+          0.23999999463558197
+        ],
+        [
+          -197.04501342773438,
+          -78.08647918701172,
+          6.260000228881836
+        ]
+      ],
+      "height": 6.02,
+      "vertices": 368,
+      "faces": 228,
+      "triangles": 648,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 12192
+    },
+    {
+      "name": "62 · 1号外廊梁",
+      "type": "MESH",
+      "bounds": [
+        [
+          -166.26388549804688,
+          -133.91351318359375,
+          0.23999999463558197
+        ],
+        [
+          -157.04501342773438,
+          -129.08648681640625,
+          6.260000228881836
+        ]
+      ],
+      "height": 6.02,
+      "vertices": 400,
+      "faces": 248,
+      "triangles": 704,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 13248
+    },
+    {
+      "name": "62 · 洞口 001",
+      "type": "MESH",
+      "bounds": [
+        [
+          -193.0,
+          -45.605010986328125,
+          0.6800000071525574
+        ],
+        [
+          -179.60000610351562,
+          -45.394989013671875,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.97,
+      "vertices": 32,
+      "faces": 24,
+      "triangles": 48,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 960
+    },
+    {
+      "name": "62 · 洞口 001.001",
+      "type": "MESH",
+      "bounds": [
+        [
+          -186.90374755859375,
+          -46.0,
+          0.7599999904632568
+        ],
+        [
+          -186.53375244140625,
+          -45.0,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.89,
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 720
+    },
+    {
+      "name": "62 · 洞口 001.002",
+      "type": "MESH",
+      "bounds": [
+        [
+          -187.74124145507812,
+          -46.0,
+          0.7599999904632568
+        ],
+        [
+          -187.37124633789062,
+          -45.0,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.89,
+      "vertices": 16,
+      "faces": 12,
+      "triangles": 24,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 480
+    },
+    {
+      "name": "62 · 洞口 001.003",
+      "type": "MESH",
+      "bounds": [
+        [
+          -188.57876586914062,
+          -46.0,
+          0.7599999904632568
+        ],
+        [
+          -188.20875549316406,
+          -45.0,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.89,
+      "vertices": 16,
+      "faces": 12,
+      "triangles": 24,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 480
+    },
+    {
+      "name": "62 · 洞口 001.004",
+      "type": "MESH",
+      "bounds": [
+        [
+          -189.416259765625,
+          -46.0,
+          0.7599999904632568
+        ],
+        [
+          -189.0462646484375,
+          -45.0,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.89,
+      "vertices": 16,
+      "faces": 12,
+      "triangles": 24,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 480
+    },
+    {
+      "name": "62 · 洞口 001.005",
+      "type": "MESH",
+      "bounds": [
+        [
+          -190.25375366210938,
+          -46.0,
+          0.7599999904632568
+        ],
+        [
+          -189.88375854492188,
+          -45.0,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.89,
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 720
+    },
+    {
+      "name": "62 · 门楣 001",
+      "type": "MESH",
+      "bounds": [
+        [
+          -190.35000610351562,
+          -45.8650016784668,
+          5.119999885559082
+        ],
+        [
+          -186.64999389648438,
+          -45.1349983215332,
+          8.369999885559082
+        ]
+      ],
+      "height": 3.25,
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 720
+    },
+    {
+      "name": "62 · 洞口 003",
+      "type": "MESH",
+      "bounds": [
+        [
+          -194.0,
+          -76.60501098632812,
+          0.6800000071525574
+        ],
+        [
+          -173.0,
+          -76.39498901367188,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.97,
+      "vertices": 32,
+      "faces": 24,
+      "triangles": 48,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 960
+    },
+    {
+      "name": "62 · 洞口 003.001",
+      "type": "MESH",
+      "bounds": [
+        [
+          -185.36500549316406,
+          -77.0,
+          0.7599999904632568
+        ],
+        [
+          -184.9949951171875,
+          -76.0,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.89,
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 720
+    },
+    {
+      "name": "62 · 洞口 003.002",
+      "type": "MESH",
+      "bounds": [
+        [
+          -184.52499389648438,
+          -77.0,
+          0.7599999904632568
+        ],
+        [
+          -184.15499877929688,
+          -76.0,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.89,
+      "vertices": 16,
+      "faces": 12,
+      "triangles": 24,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 480
+    },
+    {
+      "name": "62 · 洞口 003.003",
+      "type": "MESH",
+      "bounds": [
+        [
+          -183.68499755859375,
+          -77.0,
+          0.7599999904632568
+        ],
+        [
+          -183.31500244140625,
+          -76.0,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.89,
+      "vertices": 16,
+      "faces": 12,
+      "triangles": 24,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 480
+    },
+    {
+      "name": "62 · 洞口 003.004",
+      "type": "MESH",
+      "bounds": [
+        [
+          -182.84500122070312,
+          -77.0,
+          0.7599999904632568
+        ],
+        [
+          -182.47500610351562,
+          -76.0,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.89,
+      "vertices": 16,
+      "faces": 12,
+      "triangles": 24,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 480
+    },
+    {
+      "name": "62 · 洞口 003.005",
+      "type": "MESH",
+      "bounds": [
+        [
+          -182.00497436523438,
+          -77.0,
+          0.7599999904632568
+        ],
+        [
+          -181.63499450683594,
+          -76.0,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.89,
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 720
+    },
+    {
+      "name": "62 · 门楣 003",
+      "type": "MESH",
+      "bounds": [
+        [
+          -185.35000610351562,
+          -76.86499786376953,
+          5.119999885559082
+        ],
+        [
+          -181.64999389648438,
+          -76.13500213623047,
+          8.369999885559082
+        ]
+      ],
+      "height": 3.25,
+      "vertices": 24,
+      "faces": 18,
+      "triangles": 36,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 720
+    },
+    {
+      "name": "62 · 横向接驳门框 001",
+      "type": "MESH",
+      "bounds": [
+        [
+          -205.2671356201172,
+          -34.534969329833984,
+          0.6800000071525574
+        ],
+        [
+          -199.5,
+          25.5,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.97,
+      "vertices": 464,
+      "faces": 348,
+      "triangles": 696,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 13920
+    },
+    {
+      "name": "62 · 横向接驳门框 003",
+      "type": "MESH",
+      "bounds": [
+        [
+          -194.372314453125,
+          -138.51275634765625,
+          0.6800000071525574
+        ],
+        [
+          -155.27035522460938,
+          -76.48471069335938,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.97,
+      "vertices": 314,
+      "faces": 235,
+      "triangles": 472,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 9432
+    },
+    {
+      "name": "62 · 横向接驳门框 004",
+      "type": "MESH",
+      "bounds": [
+        [
+          -106.20728302001953,
+          -165.5,
+          0.6800000071525574
+        ],
+        [
+          -82.5,
+          -148.5,
+          10.649999618530273
+        ]
+      ],
+      "height": 9.97,
+      "vertices": 208,
+      "faces": 156,
+      "triangles": 312,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 6240
+    },
+    {
+      "name": "62 · 北楼梯回转平台",
+      "type": "MESH",
+      "bounds": [
+        [
+          -222.21499633789062,
+          -18.554990768432617,
+          0.23999999463558197
+        ],
+        [
+          -201.90469360351562,
+          -9.4450101852417,
+          12.34000015258789
+        ]
+      ],
+      "height": 12.1,
+      "vertices": 462,
+      "faces": 293,
+      "triangles": 800,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 15144
+    },
+    {
+      "name": "62 · 踏步基础与平台收口",
+      "type": "MESH",
+      "bounds": [
+        [
+          -222.33999633789062,
+          -175.47500610351562,
+          0.27000001072883606
+        ],
+        [
+          -78.27240753173828,
+          91.96446228027344,
+          0.8650000095367432
+        ]
+      ],
+      "height": 0.595,
+      "vertices": 56,
+      "faces": 42,
+      "triangles": 84,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1680
+    },
+    {
+      "name": "WL · 北旋梯 | 花岗岩踏步与防滑条",
+      "type": "MESH",
+      "bounds": [
+        [
+          -185.65988159179688,
+          -55.639801025390625,
+          0.5931400060653687
+        ],
+        [
+          -181.24021911621094,
+          -51.22010040283203,
+          5.128499984741211
+        ]
+      ],
+      "height": 4.5354,
+      "vertices": 1312,
+      "faces": 984,
+      "triangles": 1968,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 39360
+    },
+    {
+      "name": "WL · 北旋梯 | 双侧扶手",
+      "type": "MESH",
+      "bounds": [
+        [
+          -185.78038024902344,
+          -55.76007080078125,
+          0.628570020198822
+        ],
+        [
+          -181.12051391601562,
+          -51.099090576171875,
+          6.230999946594238
+        ]
+      ],
+      "height": 5.6024,
+      "vertices": 7816,
+      "faces": 5454,
+      "triangles": 12540,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 244272
+    },
+    {
+      "name": "WL · 北旋梯 | 梯梁与支承",
+      "type": "MESH",
+      "bounds": [
+        [
+          -185.90499877929688,
+          -55.8849983215332,
+          0.3831399977207184
+        ],
+        [
+          -180.9949951171875,
+          -50.794681549072266,
+          5.137499809265137
+        ]
+      ],
+      "height": 4.7544,
+      "vertices": 2960,
+      "faces": 2140,
+      "triangles": 4600,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 90720
+    },
+    {
+      "name": "WL · 南旋梯 | 花岗岩踏步与防滑条",
+      "type": "MESH",
+      "bounds": [
+        [
+          -185.65988159179688,
+          -70.20989227294922,
+          0.5931400060653687
+        ],
+        [
+          -181.24021911621094,
+          -65.79019927978516,
+          5.128499984741211
+        ]
+      ],
+      "height": 4.5354,
+      "vertices": 1312,
+      "faces": 984,
+      "triangles": 1968,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 39360
+    },
+    {
+      "name": "WL · 南旋梯 | 双侧扶手",
+      "type": "MESH",
+      "bounds": [
+        [
+          -185.78038024902344,
+          -70.33094024658203,
+          0.628570020198822
+        ],
+        [
+          -181.12051391601562,
+          -65.669921875,
+          6.230999946594238
+        ]
+      ],
+      "height": 5.6024,
+      "vertices": 7816,
+      "faces": 5454,
+      "triangles": 12540,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 244272
+    },
+    {
+      "name": "WL · 南旋梯 | 梯梁与支承",
+      "type": "MESH",
+      "bounds": [
+        [
+          -185.90499877929688,
+          -70.63532257080078,
+          0.3831399977207184
+        ],
+        [
+          -180.9949951171875,
+          -65.54499816894531,
+          5.137499809265137
+        ]
+      ],
+      "height": 4.7544,
+      "vertices": 2960,
+      "faces": 2140,
+      "triangles": 4600,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 90720
+    },
+    {
+      "name": "食堂 · 高",
+      "type": "FONT",
+      "bounds": [
+        [
+          -175.1265869140625,
+          -67.27069854736328,
+          10.295000076293945
+        ],
+        [
+          -174.46530151367188,
+          -66.20832061767578,
+          11.5649995803833
+        ]
+      ],
+      "height": 1.27,
+      "vertices": 5750,
+      "faces": 5163,
+      "triangles": 9188,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 179256
+    },
+    {
+      "name": "食堂 · 新",
+      "type": "FONT",
+      "bounds": [
+        [
+          -176.01669311523438,
+          -65.50090789794922,
+          10.295000076293945
+        ],
+        [
+          -175.4298858642578,
+          -64.40521240234375,
+          11.5649995803833
+        ]
+      ],
+      "height": 1.27,
+      "vertices": 6330,
+      "faces": 5673,
+      "triangles": 10104,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 197208
+    },
+    {
+      "name": "食堂 · 园",
+      "type": "FONT",
+      "bounds": [
+        [
+          -176.72747802734375,
+          -63.72914123535156,
+          10.295000076293945
+        ],
+        [
+          -176.2253875732422,
+          -62.6048583984375,
+          11.5649995803833
+        ]
+      ],
+      "height": 1.27,
+      "vertices": 4570,
+      "faces": 4105,
+      "triangles": 7304,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 142488
+    },
+    {
+      "name": "食堂 · 区",
+      "type": "FONT",
+      "bounds": [
+        [
+          -177.259521484375,
+          -61.954620361328125,
+          10.295000076293945
+        ],
+        [
+          -176.85073852539062,
+          -60.80805969238281,
+          11.5649995803833
+        ]
+      ],
+      "height": 1.27,
+      "vertices": 3360,
+      "faces": 3016,
+      "triangles": 5368,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 104736
+    },
+    {
+      "name": "食堂 · 学",
+      "type": "FONT",
+      "bounds": [
+        [
+          -177.6132049560547,
+          -60.17625045776367,
+          10.295000076293945
+        ],
+        [
+          -177.30572509765625,
+          -59.015750885009766,
+          11.5649995803833
+        ]
+      ],
+      "height": 1.27,
+      "vertices": 5460,
+      "faces": 4898,
+      "triangles": 8720,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 170160
+    },
+    {
+      "name": "食堂 · 生",
+      "type": "FONT",
+      "bounds": [
+        [
+          -177.7894744873047,
+          -58.3931999206543,
+          10.295000076293945
+        ],
+        [
+          -177.5891571044922,
+          -57.22861099243164,
+          11.5649995803833
+        ]
+      ],
+      "height": 1.27,
+      "vertices": 3460,
+      "faces": 3110,
+      "triangles": 5532,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 107904
+    },
+    {
+      "name": "食堂 · 食",
+      "type": "FONT",
+      "bounds": [
+        [
+          -177.809814453125,
+          -56.60673904418945,
+          10.295000076293945
+        ],
+        [
+          -177.67953491210938,
+          -55.445091247558594,
+          11.5649995803833
+        ]
+      ],
+      "height": 1.27,
+      "vertices": 4170,
+      "faces": 3741,
+      "triangles": 6660,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 129960
+    },
+    {
+      "name": "食堂 · 堂",
+      "type": "FONT",
+      "bounds": [
+        [
+          -177.74560546875,
+          -54.82305908203125,
+          10.295000076293945
+        ],
+        [
+          -177.50555419921875,
+          -53.658748626708984,
+          11.5649995803833
+        ]
+      ],
+      "height": 1.27,
+      "vertices": 5560,
+      "faces": 4992,
+      "triangles": 8884,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 173328
+    },
+    {
+      "name": "WL · C | 双洞口二层平台",
+      "type": "MESH",
+      "bounds": [
+        [
+          -209.0,
+          -76.5,
+          4.090000152587891
+        ],
+        [
+          -171.0,
+          -46.5,
+          5.119999885559082
+        ]
+      ],
+      "height": 1.03,
+      "vertices": 544,
+      "faces": 814,
+      "triangles": 1088,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 19584
+    },
+    {
+      "name": "WL · 食堂 | 弧面分缝铝板",
+      "type": "MESH",
+      "bounds": [
+        [
+          -181.8000030517578,
+          -71.6243896484375,
+          9.960000038146973
+        ],
+        [
+          -171.6553955078125,
+          -50.443878173828125,
+          12.274999618530273
+        ]
+      ],
+      "height": 2.315,
+      "vertices": 1536,
+      "faces": 1056,
+      "triangles": 2496,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 48384
+    },
+    {
+      "name": "思佩桥 · 思",
+      "type": "FONT",
+      "bounds": [
+        [
+          -96.80301666259766,
+          -44.24932098388672,
+          1.9031699895858765
+        ],
+        [
+          -95.55571746826172,
+          -43.892181396484375,
+          3.083169937133789
+        ]
+      ],
+      "height": 1.18,
+      "vertices": 4420,
+      "faces": 3966,
+      "triangles": 7060,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 137760
+    },
+    {
+      "name": "思佩桥 · 佩",
+      "type": "FONT",
+      "bounds": [
+        [
+          -95.40078735351562,
+          -43.96887969970703,
+          1.8388299942016602
+        ],
+        [
+          -94.15348815917969,
+          -43.611671447753906,
+          3.0188300609588623
+        ]
+      ],
+      "height": 1.18,
+      "vertices": 6160,
+      "faces": 5532,
+      "triangles": 9844,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 192048
+    },
+    {
+      "name": "思佩桥 · 桥",
+      "type": "FONT",
+      "bounds": [
+        [
+          -93.9985580444336,
+          -43.688499450683594,
+          1.7688000202178955
+        ],
+        [
+          -92.75125885009766,
+          -43.331268310546875,
+          2.9488000869750977
+        ]
+      ],
+      "height": 1.18,
+      "vertices": 5540,
+      "faces": 4970,
+      "triangles": 8848,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 172656
+    },
+    {
+      "name": "WL · 思佩桥 | 白色弧面桥侧",
+      "type": "MESH",
+      "bounds": [
+        [
+          -138.488037109375,
+          -52.476558685302734,
+          0.32499998807907104
+        ],
+        [
+          -78.4046630859375,
+          -40.059818267822266,
+          3.7109999656677246
+        ]
+      ],
+      "height": 3.386,
+      "vertices": 1216,
+      "faces": 912,
+      "triangles": 1824,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 36480
+    },
+    {
+      "name": "三号学科楼 · 精准智能化学全国重点实验室",
+      "type": "FONT",
+      "bounds": [
+        [
+          45.2599983215332,
+          -205.42599487304688,
+          22.479999542236328
+        ],
+        [
+          53.75,
+          -205.3719940185547,
+          23.200000762939453
+        ]
+      ],
+      "height": 0.72,
+      "vertices": 66310,
+      "faces": 59499,
+      "triangles": 105916,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 2066712
+    },
+    {
+      "name": "三号学科楼 · STATE KEY LABORATORY OF PRECISION AND INTELLIGENT CHEMISTRY",
+      "type": "FONT",
+      "bounds": [
+        [
+          45.2599983215332,
+          -205.406005859375,
+          22.14349937438965
+        ],
+        [
+          53.75,
+          -205.3719940185547,
+          22.35650062561035
+        ]
+      ],
+      "height": 0.213,
+      "vertices": 26600,
+      "faces": 23796,
+      "triangles": 42416,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 828192
+    },
+    {
+      "name": "三号学科楼 · pic",
+      "type": "FONT",
+      "bounds": [
+        [
+          43.814998626708984,
+          -205.55099487304688,
+          22.3700008392334
+        ],
+        [
+          44.70500183105469,
+          -205.4969940185547,
+          22.950000762939453
+        ]
+      ],
+      "height": 0.58,
+      "vertices": 2600,
+      "faces": 2328,
+      "triangles": 4148,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 80976
+    },
+    {
+      "name": "三号学科楼 · 人形机器人研究院",
+      "type": "FONT",
+      "bounds": [
+        [
+          45.2599983215332,
+          -205.42599487304688,
+          20.5
+        ],
+        [
+          52.2400016784668,
+          -205.3719940185547,
+          21.219999313354492
+        ]
+      ],
+      "height": 0.72,
+      "vertices": 34610,
+      "faces": 31073,
+      "triangles": 55300,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1078920
+    },
+    {
+      "name": "三号学科楼 · INSTITUTE OF HUMANOID ROBOTS",
+      "type": "FONT",
+      "bounds": [
+        [
+          45.2599983215332,
+          -205.406005859375,
+          20.16349983215332
+        ],
+        [
+          52.2400016784668,
+          -205.3719940185547,
+          20.37649917602539
+        ]
+      ],
+      "height": 0.213,
+      "vertices": 16480,
+      "faces": 14768,
+      "triangles": 26304,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 513408
+    },
+    {
+      "name": "三号学科楼 · 通用人工智能研究所",
+      "type": "FONT",
+      "bounds": [
+        [
+          45.2599983215332,
+          -205.42599487304688,
+          18.520000457763672
+        ],
+        [
+          53.25,
+          -205.3719940185547,
+          19.239999771118164
+        ]
+      ],
+      "height": 0.72,
+      "vertices": 40440,
+      "faces": 36320,
+      "triangles": 64628,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 1260816
+    },
+    {
+      "name": "三号学科楼 · ARTIFICIAL GENERAL INTELLIGENCE INSTITUTE",
+      "type": "FONT",
+      "bounds": [
+        [
+          45.2599983215332,
+          -205.406005859375,
+          18.183500289916992
+        ],
+        [
+          53.25,
+          -205.3719940185547,
+          18.396499633789062
+        ]
+      ],
+      "height": 0.213,
+      "vertices": 12870,
+      "faces": 11451,
+      "triangles": 20460,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 399960
+    },
+    {
+      "name": "WL · 学科楼 | 陶砖铭墙与简化徽记",
+      "type": "MESH",
+      "bounds": [
+        [
+          42.65999984741211,
+          -205.55499267578125,
+          14.399999618530273
+        ],
+        [
+          54.63999938964844,
+          -204.5500030517578,
+          25.0
+        ]
+      ],
+      "height": 10.6,
+      "vertices": 3500,
+      "faces": 3108,
+      "triangles": 6540,
+      "duplicateTriangles": 0,
+      "zeroNormals": 0,
+      "suspectEdges": 0,
+      "rawBytes": 120480
+    }
+  ],
+  "vertices": 1644348,
+  "faces": 1323710,
+  "triangles": 2555300,
+  "duplicateTriangles": 13688,
+  "zeroNormals": 0,
+  "suspectEdges": 0,
+  "rawBytes": 50395776,
+  "duplicateMeshes": [
+    [
+      "师生活动中心 B · 体量、窗网与檐口",
+      "师生活动中心 C · 体量、窗网与檐口"
+    ],
+    [
+      "师生活动中心 B · 出入口与表皮",
+      "师生活动中心 C · 出入口与表皮"
+    ],
+    [
+      "师生活动中心 A · 体量、窗网与檐口",
+      "师生活动中心 D · 体量、窗网与檐口"
+    ],
+    [
+      "师生活动中心 A · 出入口与表皮",
+      "师生活动中心 D · 出入口与表皮"
+    ],
+    [
+      "师生活动中心 D · 出入口与表皮",
+      "教工食堂 · 出入口与表皮"
+    ],
+    [
+      "教工食堂 · 出入口与表皮",
+      "人才公寓 · 出入口与表皮"
+    ],
+    [
+      "人才公寓 · 出入口与表皮",
+      "行政服务中心 A · 出入口与表皮"
+    ],
+    [
+      "行政服务中心 A · 出入口与表皮",
+      "行政服务中心 B · 出入口与表皮"
+    ],
+    [
+      "行政服务中心 B · 出入口与表皮",
+      "行政服务中心 C · 出入口与表皮"
+    ],
+    [
+      "1号学科楼 C · 体量、窗网与檐口",
+      "1号学科楼 D · 体量、窗网与檐口"
+    ],
+    [
+      "1号学科楼 C · 出入口与表皮",
+      "1号学科楼 D · 出入口与表皮"
+    ],
+    [
+      "1号学科楼 B · 出入口与表皮",
+      "1号学科楼 E · 出入口与表皮"
+    ],
+    [
+      "行政服务中心 C · 出入口与表皮",
+      "1号学科楼 F · 出入口与表皮"
+    ],
+    [
+      "1号学科楼 F · 出入口与表皮",
+      "2号学科楼 E · 出入口与表皮"
+    ],
+    [
+      "2号学科楼 E · 出入口与表皮",
+      "2号学科楼 F · 出入口与表皮"
+    ],
+    [
+      "2号学科楼 F · 出入口与表皮",
+      "3号学科楼 B · 出入口与表皮"
+    ],
+    [
+      "3号学科楼 B · 出入口与表皮",
+      "3号学科楼 E · 出入口与表皮"
+    ],
+    [
+      "3号学科楼 E · 出入口与表皮",
+      "3号学科楼 F · 出入口与表皮"
+    ],
+    [
+      "basketball1",
+      "basketball2"
+    ],
+    [
+      "basketball3",
+      "basketball4"
+    ],
+    [
+      "basketball5",
+      "basketball6"
+    ],
+    [
+      "tennis1",
+      "tennis2"
+    ],
+    [
+      "北门1",
+      "北门2"
+    ],
+    [
+      "WL · 4号 · 落地勒脚",
+      "WL · 7号 · 落地勒脚"
+    ],
+    [
+      "62 · 活动中心接缝",
+      "62 · 活动中心上层接缝"
+    ],
+    [
+      "62 · 洞口 001.002",
+      "62 · 洞口 001.003"
+    ],
+    [
+      "62 · 洞口 001.003",
+      "62 · 洞口 001.004"
+    ],
+    [
+      "62 · 洞口 001.004",
+      "62 · 洞口 003.002"
+    ],
+    [
+      "62 · 洞口 003.002",
+      "62 · 洞口 003.003"
+    ],
+    [
+      "62 · 洞口 003.003",
+      "62 · 洞口 003.004"
+    ],
+    [
+      "62 · 门楣 001",
+      "62 · 门楣 003"
+    ]
+  ],
+  "coincidentObjects": [],
+  "bounds": [
+    [
+      -10000.0,
+      -10000.0,
+      -8.8
+    ],
+    [
+      10000.0,
+      10000.0,
+      74.71
+    ]
+  ]
+}

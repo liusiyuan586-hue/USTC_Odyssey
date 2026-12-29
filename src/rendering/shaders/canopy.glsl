@@ -1,0 +1,9 @@
+vec3 n=inverseTransformDirection(normal,viewMatrix);
+vec3 dir=inverseTransformDirection(normalize(vViewPosition),viewMatrix);
+vec3 pos=cameraPosition-dir*length(vViewPosition);
+float leaves=sin(pos.x*6.+sin(pos.z*11.))*sin(pos.z*8.+pos.y*7.);
+float rim=pow(1.-abs(dot(n,dir)),2.5);
+float wrap=smoothstep(-.45,.95,dot(n,beam)+.14*leaves);
+float transmission=pow(max(0.,dot(beam,-dir)),4.);
+outgoingLight*=.83+.21*n.y+.09*leaves;
+outgoingLight+=diffuseColor.rgb*beamTint*beamPower*(.24*wrap+rim*(.13+.75*transmission));
