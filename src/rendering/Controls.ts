@@ -172,6 +172,11 @@ export function controls(cycle: DayNightCycle, engine: EngineContext) {
   }
   dom.addEventListener('keydown', guard)
   return {
+    show(active: boolean) {
+      open = active
+      gui.show(active)
+      refresh()
+    },
     update() {
       count++
       const now = performance.now()

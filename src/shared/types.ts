@@ -15,6 +15,7 @@ export interface EngineContext {
   scene: Scene
   camera: PerspectiveCamera
   renderer: WebGLRenderer
+  setScale?(scale: number): void
   canvas: HTMLCanvasElement
   assets: AssetManager
   events: EventBus
@@ -54,7 +55,28 @@ export interface TimeControl {
   getHour(): number
   setHour(hour: number): void
 }
+export interface DisplayOptions {
+  quality: 'low' | 'medium' | 'high'
+  paused: boolean
+  speed: number
+  exposure: number
+  aa: boolean
+  bloom: boolean
+  shadows: boolean
+  reflection: boolean
+  grassDensity: number
+  trees: boolean
+  grass: boolean
+  shrubs: boolean
+  windOn: boolean
+  fog: boolean
+  fresnel: number
+  lod: number
+}
 export interface Environment extends TimeControl {
+  options: DisplayOptions
+  applyQuality(level: DisplayOptions['quality']): void
+  debug(show: boolean): void
   update(dt: number): void
   render(): void
   dispose(): void

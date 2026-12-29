@@ -12,6 +12,13 @@ export async function launch(setup: Setup) {
   function fail(error: unknown) {
     dispose()
     console.error(error)
+    const loader = document.getElementById('loading')
+    if (loader) {
+      loader.classList.remove('ready')
+      loader.querySelector('p')!.textContent = '校园载入失败，请检查网络和 WebGL 2 支持'
+      loader.querySelector('button')!.hidden = false
+      return
+    }
     const msg = document.createElement('pre')
     msg.textContent = '启动或绘制失败 · ' + String(error)
     document.body.append(msg)
