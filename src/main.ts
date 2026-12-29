@@ -1,69 +1,37 @@
-import { Box3Helper, Box3, Mesh, MeshStandardMaterial } from 'three'
+import './styles/game.css'
 import { launch } from './core'
 import { createCampus } from './world'
 import { createEnvironment } from './rendering'
-import { createGameplay } from './gameplay'
+import { createExperience } from './gameplay'
+
+const loader = document.getElementById('loading')!
+loader.querySelector('button')!.onclick = () => location.reload()
+async function phase(name: string, width: number) {
+  loader.querySelector('p')!.textContent = name
+  loader.querySelector('i')!.style.width = width + '%'
+  await new Promise((resolve) => setTimeout(resolve, 32))
+}
 void launch(async (engine, own) => {
-  const start = performance.now()
-  const world = await createCampus()
-  engine.scene.add(world.root)
+  await phase('正在载入校园', 8)
+  const campus = createCampus()
+  const hint = document.querySelector('.hint')
+  const observer = new MutationObserver(() => {
+    if (hint) loader.querySelector('p')!.textContent = hint.textContent
+  })
+  if (hint) observer.observe(hint, { childList: true })
+  const world = await campus.finally(() => observer.disconnect())
   own(() => world.dispose())
+  await phase('正在准备建筑资源', 58)
+  engine.scene.add(world.root)
+  if (world.collisionRoot) engine.scene.add(world.collisionRoot)
+  await phase('正在初始化自然环境', 74)
   const environment = createEnvironment({ engine, world })
   own(() => environment.dispose())
-  const gameplay = createGameplay({ engine, world, environment })
-  own(() => gameplay.dispose())
-  const bounds = new Box3Helper(new Box3().setFromObject(world.root), 0xffcc33)
-  bounds.visible = false
-  engine.scene.add(bounds)
-  own(() => bounds.dispose())
-  const collision = world.collisionRoot
-  if (collision) engine.scene.add(collision)
-  const mats = new Set<MeshStandardMaterial>()
-  world.root.traverse((m) => {
-    if (m instanceof Mesh && m.material instanceof MeshStandardMaterial) mats.add(m.material)
-  })
-  const panel = document.createElement('div')
-  panel.className = 'metrics'
-  document.body.append(panel)
-  const onKey = (e: KeyboardEvent) => {
-    if (e.repeat || e.ctrlKey || e.altKey || e.metaKey) return
-    if (e.code === 'KeyB') bounds.visible = !bounds.visible
-    if (e.code === 'KeyC' && collision) collision.visible = !collision.visible
-    if (e.code === 'KeyV') mats.forEach((m) => (m.wireframe = !m.wireframe))
-    if (e.code === 'KeyH') document.body.classList.toggle('clean')
-  }
-  window.addEventListener('keydown', onKey)
-  own(() => {
-    panel.remove()
-    document.body.classList.remove('clean')
-    window.removeEventListener('keydown', onKey)
-  })
-  let then = performance.now(),
-    count = 0
-  const load = Math.round(then - start)
-  return (dt) => {
-    gameplay.update(dt)
-    environment.update(dt)
-    environment.render()
-    count++
-    const now = performance.now()
-    if (now - then >= 1000) {
-      const { render, memory } = engine.renderer.info
-      panel.textContent =
-        ((count * 1000) / (now - then)).toFixed(1) +
-        ' FPS  ·  ' +
-        render.calls +
-        ' calls  ·  ' +
-        render.triangles +
-        ' tris  ·  ' +
-        memory.geometries +
-        ' geo  ·  ' +
-        memory.textures +
-        ' tex  ·  ' +
-        load +
-        ' ms'
-      then = now
-      count = 0
-    }
-  }
+  await phase('正在准备光照与阴影', 88)
+  const game = createExperience({ engine, world, environment })
+  own(game.dispose)
+  game.frame(0)
+  await phase('正在进入校园', 100)
+  loader.classList.add('ready')
+  return game.frame
 })

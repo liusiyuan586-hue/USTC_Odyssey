@@ -10,6 +10,7 @@ import { surfaceLight } from './SurfaceLight'
 import { vegetation } from './vegetation/VegetationSystem'
 import { campusMaterials } from './CampusMaterials'
 import { surroundings } from './Surroundings'
+import { levels } from './quality'
 import { controls } from './Controls'
 
 export function createEnvironment(context: Context): Environment {
@@ -53,6 +54,11 @@ export function createEnvironment(context: Context): Environment {
     cycle.params.paused = true
   }
   return {
+    options: cycle.params,
+    applyQuality(quality) {
+      Object.assign(cycle.params, levels[quality], { quality })
+    },
+    debug: gui.show,
     getHour: cycle.getHour,
     setHour(hour) {
       cycle.setHour(hour)

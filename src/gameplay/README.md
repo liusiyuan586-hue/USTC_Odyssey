@@ -1,6 +1,8 @@
 # 交互与集成
 
-从 `src/gameplay/index.ts` 导入 `createGameplay({ engine, world, environment }): Gameplay`。参数、所有权和释放规则见[公共接口](../../docs/API.md)。
+第五阶段完整游戏由 `createExperience` 负责输入、状态、视点和帧内调度。`journey.ts` 维护键表、地标和存档，`Lab.ts` 维护实验材质，`ui/Atlas.ts` 与 `ui/screens.ts` 负责地图和游戏界面。详见[验收报告](../../reports/game_v5.md)。
+
+独立交互沙盒从 `src/gameplay/index.ts` 导入 `createGameplay({ engine, world, environment }): Gameplay`。参数、所有权和释放规则见[公共接口](../../docs/API.md)。
 
 Gameplay.ts 连接指针锁定、输入、重力和地标，collision/move.ts 实现分步圆柱与轴对齐盒碰撞，ui/hud.ts 为临时界面。测试页使用 mockWorld 和 mockTime。
 

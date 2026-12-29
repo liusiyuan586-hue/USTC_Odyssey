@@ -102,3 +102,9 @@ void launch(async (engine, own) => {
 - Engine.start(frame)、pause()、resume()、dispose() 仅由集成层调用。size 为 CSS 像素 width、height 与封顶后的 dpr。config 包含 space、player、camera、maxDelta、quality、profiles、dev。
 - events.on(name, fn) 返回取消订阅函数，emit(name, data) 同步广播，clear() 清空。pause 载荷为暂停布尔值，resize 为 size，landmark 为当前地标 id 或 null。
 - 测试可直接导入 shared/mocks/world 的 mockWorld(rendering=false): WorldData 和 mockTime(): TimeControl。接口变更时同步更新模拟数据、测试与本文。
+
+## 第五阶段完整游戏接入
+
+- 完整入口通过 createExperience({ engine, world, environment }) 获得 frame(dt) 和 dispose()。由 launch 注册帧函数与销毁回调。交互工作台仍使用 createGameplay 和 TimeControl 模拟对象。
+- Environment 新增 options、applyQuality(level) 与 debug(show)。options 是环境持有的可变 DisplayOptions，涵盖画质、时间、曝光、后处理、阴影、反射、植被、风、雾、Fresnel 和 LOD。设置页同步修改，摄影和实验退出时按快照还原。切档必须调用 applyQuality 来同步内部配置。debug 控制已有 GUI 的可见性。
+- EngineContext.setScale?(scale) 设置渲染比例并触发尺寸更新，设置页范围为 0.5 到 1。测试替身可以省略。全局快捷键表见 src/gameplay/journey.ts。游戏存档使用 odyssey5.settings 和 odyssey5.places。

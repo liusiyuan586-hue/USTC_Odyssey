@@ -19,6 +19,11 @@ export class Engine implements EngineContext {
   private id = 0
   private paused = true
   private frame?: (dt: number) => void
+  private scale = 1
+  setScale(scale: number) {
+    this.scale = scale
+    window.dispatchEvent(new Event('resize'))
+  }
   constructor() {
     const context = this.canvas.getContext('webgl2', { antialias: true })
     if (!context) throw Error('无法初始化 WebGL 2，请启用浏览器硬件加速并检查显卡驱动。')
@@ -28,7 +33,7 @@ export class Engine implements EngineContext {
     const resize = () => {
       const width = Math.max(1, innerWidth),
         height = Math.max(1, innerHeight),
-        dpr = Math.min(devicePixelRatio, config.profiles[config.quality].dpr)
+        dpr = this.scale * Math.min(devicePixelRatio, config.profiles[config.quality].dpr)
       Object.assign(this.size, { width, height, dpr })
       this.camera.aspect = width / height
       this.camera.updateProjectionMatrix()
