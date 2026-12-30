@@ -1,0 +1,32 @@
+{
+  "errors": [],
+  "samples": {
+    "menu": {
+      "frames": 281,
+      "fps": 56.02,
+      "p99": 33.4
+    },
+    "library": {
+      "frames": 271,
+      "fps": 54.2,
+      "p99": 33.4
+    },
+    "sunset": {
+      "frames": 300,
+      "fps": 60,
+      "p99": 16.8
+    },
+    "night": {
+      "frames": 300,
+      "fps": 60,
+      "p99": 16.8
+    },
+    "overview": {
+      "frames": 260,
+      "fps": 51.83,
+      "p99": 33.4
+    }
+  },
+  "version": "计算机图形学课程作品  V1.0",
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

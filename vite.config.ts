@@ -7,7 +7,7 @@ export default defineConfig(({ mode }) => {
   return {
     base: './',
     cacheDir: 'node_modules/.vite-' + mode,
-    server: { strictPort: true },
+    server: { strictPort: true, watch: { ignored: ['**/release/**'] } },
     optimizeDeps: { entries: [entry] },
     plugins: [
       {

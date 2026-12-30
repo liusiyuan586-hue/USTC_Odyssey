@@ -279,6 +279,10 @@ export function createExperience({
         break
       case 'lab':
         root.innerHTML = ui.lab(p)
+        const depth = get('[data-k=depth]') as HTMLInputElement
+        lab.range.value = c.position.y > 95 ? 1100 : 200
+        depth.value = String(lab.range.value)
+        depth.nextElementSibling!.textContent = depth.value
         choose(6)
         statsAt = performance.now()
         frames = 0
@@ -293,6 +297,7 @@ export function createExperience({
     }
   }
   function choose(i: number) {
+    get('#depth-range').hidden = i !== 3
     lab.select(i)
     pass = i
     get('#explain').textContent = passes[i].join(' · ')
@@ -411,7 +416,8 @@ export function createExperience({
       if (k === 'exposure') p.exposure = n
       if (k === 'grid') get('.grid').hidden = !el.checked
     } else if (nav.mode === 'lab') {
-      if (k === 'parallel') parallel = el.checked
+      if (k === 'depth') lab.range.value = n
+      else if (k === 'parallel') parallel = el.checked
       else if (k === 'trees') p.trees = p.shrubs = p.grass = el.checked
       else Object.assign(p, { [k]: k === 'fresnel' ? Number(v) : v })
     }
