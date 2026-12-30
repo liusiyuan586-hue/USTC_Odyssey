@@ -1,4 +1,4 @@
-import { members } from '../credits'
+import { members, version } from '../credits'
 import { passes } from '../Lab'
 import { clock, type Preferences, type Site } from '../journey'
 import type { DisplayOptions } from '../../shared'
@@ -25,7 +25,7 @@ export const emblem = `<svg class="emblem" viewBox="0 0 64 64"><circle cx="32" c
 const nav = (items: [string, string, keyof typeof paths][]) =>
   `<nav>${items.map(([id, name, n]) => `<button data-do="${id}">${icon(n)}<span>${name}</span><i></i></button>`).join('')}</nav>`
 const bar = '<div class="rule"><i></i></div>'
-const foot = '<footer>计算机图形学课程作品 <b></b> V 0.5</footer>'
+const foot = `<footer>计算机图形学课程作品 <b></b> ${version}</footer>`
 const close = `<button class="back" data-do="back" aria-label="返回">${icon('back')} 返回 <kbd>Esc</kbd></button>`
 const heading = (cn: string, en: string) => `<div class="eyebrow">${en}</div><h2>${cn}</h2>`
 export const menu = `<div class="veil"></div><div class="signature">${emblem}<span>中国科学技术大学<br><em>高新校区</em></span></div>
@@ -85,5 +85,6 @@ ${time(h)}${range('曝光', 'exposure', e, 0.3, 2, 0.01)}${range('视场角', 'f
 <div class="caption">拖动观察　 /　 WASD 移动　 Q E 升降　 Shift 加速　 滚轮变焦　 H 隐藏</div><div class="grid" hidden></div>`
 export const lab = (p: DisplayOptions) => `<aside>${close}${heading('图形学实验', 'GRAPHICS LAB')}
 <div class="modes">${passes.map(([title], i) => `<button data-do="pass" data-i="${i}">${title}</button>`).join('')}</div><p id="explain"></p>
+<div id="depth-range" hidden>${range('深度范围 (米)', 'depth', 200, 20, 2000, 10)}</div>
 <div class="switches">${check('植被', 'trees', p.trees)}${check('风动', 'windOn', p.windOn)}${check('水面反射', 'reflection', p.reflection)}${check('Fresnel', 'fresnel', p.fresnel > 0)}${check('雾效', 'fog', p.fog)}${check('Bloom', 'bloom', p.bloom)}</div>
 ${range('LOD', 'lod', p.lod, 0.4, 1.6, 0.1)}${check('正交投影', 'parallel', false)}<div id="stats"></div></aside>`

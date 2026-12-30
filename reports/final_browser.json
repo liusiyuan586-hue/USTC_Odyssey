@@ -1,0 +1,228 @@
+{
+  "errors": [],
+  "external": [],
+  "steps": [
+    "01_loading",
+    "02_main_menu",
+    "03_exploration",
+    "05_campus_map",
+    "06_landmark_discovery",
+    "07_photo_mode",
+    "04_campus_overview",
+    "11_white_model",
+    "12_wireframe",
+    "13_normals",
+    "depth_600m",
+    "14_depth",
+    "base",
+    "lighting",
+    "15_final_render",
+    "08_pause",
+    "09_settings",
+    "10_about"
+  ],
+  "sizes": [
+    {
+      "label": "map",
+      "width": 1280,
+      "height": 720,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "photo",
+      "width": 1280,
+      "height": 720,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "lab",
+      "width": 1280,
+      "height": 720,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "pause",
+      "width": 1280,
+      "height": 720,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "settings",
+      "width": 1280,
+      "height": 720,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "menu",
+      "width": 1280,
+      "height": 720,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "map",
+      "width": 1366,
+      "height": 768,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "photo",
+      "width": 1366,
+      "height": 768,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "lab",
+      "width": 1366,
+      "height": 768,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "pause",
+      "width": 1366,
+      "height": 768,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "settings",
+      "width": 1366,
+      "height": 768,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "menu",
+      "width": 1366,
+      "height": 768,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "map",
+      "width": 1600,
+      "height": 900,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "photo",
+      "width": 1600,
+      "height": 900,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "lab",
+      "width": 1600,
+      "height": 900,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "pause",
+      "width": 1600,
+      "height": 900,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "settings",
+      "width": 1600,
+      "height": 900,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "menu",
+      "width": 1600,
+      "height": 900,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "map",
+      "width": 1920,
+      "height": 1080,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "photo",
+      "width": 1920,
+      "height": 1080,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "lab",
+      "width": 1920,
+      "height": 1080,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "pause",
+      "width": 1920,
+      "height": 1080,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "settings",
+      "width": 1920,
+      "height": 1080,
+      "out": [],
+      "overlaps": 0
+    },
+    {
+      "label": "menu",
+      "width": 1920,
+      "height": 1080,
+      "out": [],
+      "overlaps": 0
+    }
+  ],
+  "downloads": [
+    [
+      "save",
+      1920,
+      1080
+    ],
+    [
+      "hd",
+      1920,
+      1080
+    ]
+  ],
+  "visits": [
+    "图书教育中心",
+    "永怀湖",
+    "思佩桥",
+    "信智大楼",
+    "体育馆",
+    "学生食堂",
+    "田径场",
+    "师生活动中心"
+  ],
+  "offline": true,
+  "version": "计算机图形学课程作品  V1.0",
+  "resources": {
+    "campus.glb": 20640964,
+    "collision.glb": 7226756,
+    "landmarks.json": 744,
+    "vegetation.json": 85638,
+    "lights.json": 2923,
+    "metadata.json": 1085,
+    "campus.png": 4897666
+  },
+  "visited": "[\"library\",\"lake\",\"bridge\",\"xin\",\"gym\",\"canteen\",\"field\",\"center\"]"
+}

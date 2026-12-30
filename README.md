@@ -1,8 +1,8 @@
 # 科大纪行 · USTC Odyssey
 
-在浏览器里漫游中国科学技术大学高新校区。你可以从图书教育中心出发，走过思佩桥，看永怀湖上的晚霞与楼群倒影，也可以切换到鸟瞰视角查看整座校园。本项目是计算机图形学课程作品，当前分支为第五阶段体验版，第四阶段稳定版本为 **v0.4.0**。场景采用 V6.3 建模数据，尺寸未经实地测量。
+在浏览器里漫游中国科学技术大学高新校区。你可以从图书教育中心出发，走过思佩桥，看永怀湖上的晚霞与楼群倒影，也可以切换到鸟瞰视角查看整座校园。本项目是计算机图形学课程作品，课程交付版为 **V1.0**。场景采用 V6.3 建模数据，尺寸未经实地测量。
 
-![永怀湖实时主菜单](screenshots/game_v5/02_main_menu.png)
+![永怀湖实时主菜单](release/screenshots/02_main_menu.png)
 
 [第五阶段验收与已知限制](reports/game_v5.md) · [界面图鉴](screenshots/game_v5/ui_comparison.png) · [图形学同机位对照](screenshots/game_v5/graphics_lab_comparison.png)
 
@@ -10,7 +10,9 @@
 
 推荐 Node.js 24、npm 11、Git 和支持 WebGL 2 的桌面浏览器。游戏所需的 GLB、地标、灯光和植被数据均在 `public/assets/campus/`，可直接运行，无需安装 Blender 或 Git LFS。
 
-第五阶段尚未发布到远程，请在本地 `feature/gameplay` 工程根目录运行。
+**直接体验**　离线压缩包随课程材料单独提供，仓库不含 ZIP。解压「科大纪行-离线运行版.zip」后双击「科大纪行.html」，建议使用新版 Edge 或 Chrome。无需启动服务器。
+
+**源码开发**　在工程根目录运行以下命令。
 
 ```bash
 npm ci
@@ -32,6 +34,14 @@ npm run dev
 | 地图、摄影、操作帮助         | M、V、/                               |
 | 摄影机升降、观察、变焦       | E / Q、拖动、滚轮                     |
 | 图形学实验与线框等七种模式   | F2                                    |
+
+## 课程交付与复验
+
+[技术报告](docs/final_technical_report.md) · [使用说明](release/科大纪行-使用说明.md) · [最终验收](release/科大纪行-最终验收报告.md)
+
+- 成员、角色、游戏显示版本统一在 `src/gameplay/credits.ts`。npm 私有包元数据和依赖锁沿用开发工程。
+- `npm run check`、`npm run build` 检查四页工程。执行 `node tools/offline.mjs` 生成 `dist/offline/科大纪行.html`。常规 build 会重建 dist，请最后执行离线构建。
+- 可选的浏览器验收需要已安装 Edge，在工程根目录运行 `npm install --prefix .tools playwright-core@1.56.1`。运行 `node tools/offline.mjs node_modules/.odyssey/便携版` 后，执行 `node tools/final-accept.mjs node_modules/.odyssey/便携版/科大纪行.html` 和 `node tools/final-panel.mjs` 可重新生成验收图。请在副本中操作以保留原图。用 `node tools/final-fps.mjs` 测离线帧间隔。开发服务器在 5173 时运行 `node tools/final-walk.mjs` 进行五分钟漫游。运行游戏无需安装这些测试工具。
 
 ## 实机画面与技术特点
 

@@ -45,3 +45,23 @@ Thumbs.db
 *.blend
 *.blend[0-9]*
 /public/models/USTC_Gaoxin_v6_3.glb
+
+# Local defense materials and generated release outputs
+/delivery/presentation/
+/release/*
+!/release/科大纪行-使用说明.md
+!/release/科大纪行-最终验收报告.md
+!/release/docs/
+/release/docs/*
+!/release/docs/final_technical_report.md
+!/release/screenshots/
+/release/screenshots/*
+!/release/screenshots/02_main_menu.png
+!/release/screenshots/03_exploration.png
+!/release/screenshots/04_campus_overview.png
+!/release/screenshots/05_campus_map.png
+!/release/screenshots/07_photo_mode.png
+!/release/screenshots/14_depth.png
+!/release/screenshots/depth_600m.png
+!/release/screenshots/graphics_lab_comparison.png
+!/release/screenshots/orthographic.png

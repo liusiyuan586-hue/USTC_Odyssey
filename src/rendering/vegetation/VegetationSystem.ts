@@ -137,13 +137,19 @@ export function vegetation({ world, engine: { scene, camera } }: Context, cycle:
     rr = random(239)
   for (const [x, z] of bank.points) {
     if (rr() > 0.042 || z < 0 || Math.abs(z - 64) < 8 || x > 0 || reeds.count > 1580) continue
+    // The east-bank paving ends at x = -59 here. Keep the roots on its water side.
+    const eastLip = x === -59.75 && z === 38.25
     for (let i = 0; i < 12; i++) {
       reeds.setMatrixAt(
         reeds.count++,
         matrix
           .makeRotationY(rr() * 6.28)
           .scale(scale.set(1.1, 1.6 + rr() * 2.5, 1.1))
-          .setPosition(x + 0.42 * (rr() - 0.5), 0.02, z + 0.42 * (rr() - 0.5)),
+          .setPosition(
+            x + (eastLip ? 0.45 : 0) + 0.42 * (rr() - 0.5),
+            eastLip ? -0.045 : 0.02,
+            z + (eastLip ? 1.55 : 0.42) * (rr() - 0.5),
+          ),
       )
     }
   }

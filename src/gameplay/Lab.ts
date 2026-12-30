@@ -22,10 +22,11 @@ export const passes = [
 export function laboratory({ scene, camera, renderer }: EngineContext) {
   const near = { value: 0 },
     far = { value: 1 },
-    ortho = { value: false }
+    ortho = { value: false },
+    range = { value: 200 }
   const depth = new ShaderMaterial({
     side: DoubleSide,
-    uniforms: { n: near, f: far, parallel: ortho },
+    uniforms: { n: near, f: far, parallel: ortho, span: range },
     vertexShader: `void main(){
 vec4 p=vec4(position,1.);
 #ifdef USE_INSTANCING
@@ -33,16 +34,16 @@ p=instanceMatrix*p;
 #endif
 gl_Position=projectionMatrix*modelViewMatrix*p;
 }`,
-    fragmentShader: `uniform float n,f;uniform bool parallel;
+    fragmentShader: `uniform float n,f,span;uniform bool parallel;
 void main(){
 float z=gl_FragCoord.z;
 float d=parallel?mix(n,f,z):n*f/(f-z*(f-n));
-float v=clamp((d-n)/(f-n)*2.35,0.,1.);
+float v=clamp((d-n)/(min(f,span)-n),0.,1.);
 gl_FragColor=vec4(mix(vec3(.99,.97,.87),vec3(.018,.047,.114),v),1.);
 }`,
   })
   const modes = [
-    new MeshLambertMaterial({ color: 0xfff8e7, emissive: 0x615e58, side: DoubleSide, fog: false }),
+    new MeshLambertMaterial({ color: 0xa49f96, emissive: 0x484640, side: DoubleSide, fog: false }),
     new MeshBasicMaterial({ color: 0x79cec9, wireframe: true }),
     new MeshNormalMaterial({ side: DoubleSide }),
     depth,
@@ -83,6 +84,7 @@ gl_FragColor=vec4(mix(vec3(.99,.97,.87),vec3(.018,.047,.114),v),1.);
     })
   }
   return {
+    range,
     select,
     restore,
     render(i: number, parallel: boolean, full: () => void) {
